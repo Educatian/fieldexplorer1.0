@@ -10,7 +10,7 @@
       2024,
       2025
     ],
-    "generated_at": "2026-11-03",
+    "generated_at": "2026-12-03",
     "source": "OpenAlex",
     "n_sources": 91,
     "min_volume": 60,
@@ -26,138 +26,138 @@
     2025
   ],
   "total_by_year": {
-    "2019": 9979,
-    "2020": 10088,
-    "2021": 9989,
-    "2022": 10789,
-    "2023": 11827,
-    "2024": 13468,
-    "2025": 14504
+    "2019": 9550,
+    "2020": 9542,
+    "2021": 9818,
+    "2022": 10461,
+    "2023": 11788,
+    "2024": 13284,
+    "2025": 14231
   },
   "topics": [
     {
       "topic": "Artificial Intelligence in Education",
       "counts": [
         5,
-        14,
-        34,
-        59,
-        182,
-        553,
-        780
+        15,
+        37,
+        57,
+        183,
+        543,
+        771
       ],
       "shares": [
-        0.05,
-        0.139,
-        0.34,
-        0.547,
-        1.539,
-        4.106,
-        5.378
+        0.052,
+        0.157,
+        0.377,
+        0.545,
+        1.552,
+        4.088,
+        5.418
       ],
-      "slope": 0.897,
-      "recent_share": 4.742,
-      "delta": 4.647,
+      "slope": 0.8977,
+      "recent_share": 4.753,
+      "delta": 4.649,
       "trend": "rising"
     },
     {
       "topic": "Ethics and Social Impacts of AI",
       "counts": [
         26,
-        45,
-        68,
-        84,
-        121,
-        157,
-        218
+        41,
+        67,
+        78,
+        123,
+        155,
+        264
       ],
       "shares": [
-        0.261,
-        0.446,
-        0.681,
-        0.779,
-        1.023,
-        1.166,
-        1.503
+        0.272,
+        0.43,
+        0.682,
+        0.746,
+        1.043,
+        1.167,
+        1.855
       ],
-      "slope": 0.1967,
-      "recent_share": 1.334,
-      "delta": 0.981,
-      "trend": "rising"
-    },
-    {
-      "topic": "Augmented Reality Applications",
-      "counts": [
-        182,
-        221,
-        213,
-        294,
-        337,
-        331,
-        381
-      ],
-      "shares": [
-        1.824,
-        2.191,
-        2.132,
-        2.725,
-        2.849,
-        2.458,
-        2.627
-      ],
-      "slope": 0.1307,
-      "recent_share": 2.542,
-      "delta": 0.535,
+      "slope": 0.2351,
+      "recent_share": 1.511,
+      "delta": 1.16,
       "trend": "rising"
     },
     {
       "topic": "Social Robot Interaction and HRI",
       "counts": [
-        82,
-        117,
-        131,
-        168,
-        167,
+        87,
+        116,
+        134,
+        163,
+        171,
         203,
-        242
+        270
       ],
       "shares": [
-        0.822,
-        1.16,
-        1.311,
-        1.557,
-        1.412,
-        1.507,
-        1.669
+        0.911,
+        1.216,
+        1.365,
+        1.558,
+        1.451,
+        1.528,
+        1.897
       ],
-      "slope": 0.1191,
-      "recent_share": 1.588,
-      "delta": 0.597,
+      "slope": 0.131,
+      "recent_share": 1.712,
+      "delta": 0.649,
       "trend": "rising"
     },
     {
       "topic": "Virtual Reality Applications and Impacts",
       "counts": [
-        572,
-        629,
-        641,
-        674,
-        693,
-        881,
-        974
+        562,
+        573,
+        631,
+        656,
+        681,
+        868,
+        971
       ],
       "shares": [
-        5.732,
-        6.235,
-        6.417,
-        6.247,
-        5.859,
-        6.541,
-        6.715
+        5.885,
+        6.005,
+        6.427,
+        6.271,
+        5.777,
+        6.534,
+        6.823
       ],
-      "slope": 0.1072,
-      "recent_share": 6.628,
-      "delta": 0.644,
+      "slope": 0.1151,
+      "recent_share": 6.678,
+      "delta": 0.733,
+      "trend": "rising"
+    },
+    {
+      "topic": "Augmented Reality Applications",
+      "counts": [
+        188,
+        222,
+        207,
+        291,
+        336,
+        332,
+        381
+      ],
+      "shares": [
+        1.969,
+        2.327,
+        2.108,
+        2.782,
+        2.85,
+        2.499,
+        2.677
+      ],
+      "slope": 0.1146,
+      "recent_share": 2.588,
+      "delta": 0.44,
       "trend": "rising"
     },
     {
@@ -165,224 +165,224 @@
       "counts": [
         82,
         71,
-        80,
-        105,
+        85,
+        103,
         129,
         165,
-        197
+        198
       ],
       "shares": [
-        0.822,
-        0.704,
-        0.801,
-        0.973,
-        1.091,
-        1.225,
-        1.358
+        0.859,
+        0.744,
+        0.866,
+        0.985,
+        1.094,
+        1.242,
+        1.391
       ],
-      "slope": 0.105,
-      "recent_share": 1.292,
-      "delta": 0.529,
+      "slope": 0.1007,
+      "recent_share": 1.317,
+      "delta": 0.515,
       "trend": "rising"
     },
     {
       "topic": "AI in Service Interactions",
       "counts": [
-        13,
-        17,
-        28,
+        10,
+        18,
+        27,
         36,
         43,
         61,
-        106
+        97
       ],
       "shares": [
-        0.13,
-        0.169,
-        0.28,
-        0.334,
-        0.364,
-        0.453,
-        0.731
+        0.105,
+        0.189,
+        0.275,
+        0.344,
+        0.365,
+        0.459,
+        0.682
       ],
-      "slope": 0.0877,
-      "recent_share": 0.592,
-      "delta": 0.442,
+      "slope": 0.0843,
+      "recent_share": 0.571,
+      "delta": 0.423,
       "trend": "rising"
     },
     {
       "topic": "Intelligent Tutoring Systems and Adaptive Learning",
       "counts": [
-        104,
-        140,
-        149,
-        140,
-        152,
-        195,
-        272
+        103,
+        139,
+        153,
+        139,
+        150,
+        192,
+        279
       ],
       "shares": [
-        1.042,
-        1.388,
-        1.492,
-        1.298,
-        1.285,
-        1.448,
-        1.875
+        1.079,
+        1.457,
+        1.558,
+        1.329,
+        1.272,
+        1.445,
+        1.961
       ],
-      "slope": 0.0861,
-      "recent_share": 1.661,
-      "delta": 0.447,
-      "trend": "rising"
-    },
-    {
-      "topic": "EFL/ESL Teaching and Learning",
-      "counts": [
-        26,
-        30,
-        28,
-        44,
-        48,
-        82,
-        106
-      ],
-      "shares": [
-        0.261,
-        0.297,
-        0.28,
-        0.408,
-        0.406,
-        0.609,
-        0.731
-      ],
-      "slope": 0.0771,
-      "recent_share": 0.67,
-      "delta": 0.391,
+      "slope": 0.0834,
+      "recent_share": 1.703,
+      "delta": 0.435,
       "trend": "rising"
     },
     {
       "topic": "Human-Automation Interaction and Safety",
       "counts": [
-        77,
+        75,
         59,
-        78,
+        79,
         67,
         101,
         131,
-        172
+        183
       ],
       "shares": [
-        0.772,
-        0.585,
-        0.781,
-        0.621,
-        0.854,
-        0.973,
-        1.186
+        0.785,
+        0.618,
+        0.805,
+        0.64,
+        0.857,
+        0.986,
+        1.286
       ],
-      "slope": 0.0747,
-      "recent_share": 1.079,
-      "delta": 0.401,
+      "slope": 0.0818,
+      "recent_share": 1.136,
+      "delta": 0.435,
+      "trend": "rising"
+    },
+    {
+      "topic": "EFL/ESL Teaching and Learning",
+      "counts": [
+        27,
+        24,
+        29,
+        45,
+        47,
+        81,
+        102
+      ],
+      "shares": [
+        0.283,
+        0.252,
+        0.295,
+        0.43,
+        0.399,
+        0.61,
+        0.717
+      ],
+      "slope": 0.0758,
+      "recent_share": 0.663,
+      "delta": 0.396,
       "trend": "rising"
     },
     {
       "topic": "Digital Media and Visual Art",
       "counts": [
+        4,
         0,
-        0,
-        14,
+        10,
         18,
         29,
-        52,
-        47
+        51,
+        60
       ],
       "shares": [
+        0.042,
         0.0,
-        0.0,
-        0.14,
-        0.167,
-        0.245,
-        0.386,
-        0.324
+        0.102,
+        0.172,
+        0.246,
+        0.384,
+        0.422
       ],
-      "slope": 0.066,
-      "recent_share": 0.355,
-      "delta": 0.355,
+      "slope": 0.0733,
+      "recent_share": 0.403,
+      "delta": 0.382,
+      "trend": "rising"
+    },
+    {
+      "topic": "Digital Mental Health Interventions",
+      "counts": [
+        13,
+        30,
+        28,
+        30,
+        34,
+        67,
+        86
+      ],
+      "shares": [
+        0.136,
+        0.314,
+        0.285,
+        0.287,
+        0.288,
+        0.504,
+        0.604
+      ],
+      "slope": 0.0638,
+      "recent_share": 0.554,
+      "delta": 0.329,
       "trend": "rising"
     },
     {
       "topic": "Misinformation and Its Impacts",
       "counts": [
         24,
-        23,
+        22,
         32,
         42,
-        59,
-        59,
-        87
+        56,
+        57,
+        86
       ],
       "shares": [
-        0.241,
-        0.228,
-        0.32,
-        0.389,
-        0.499,
-        0.438,
-        0.6
+        0.251,
+        0.231,
+        0.326,
+        0.401,
+        0.475,
+        0.429,
+        0.604
       ],
-      "slope": 0.0599,
-      "recent_share": 0.519,
-      "delta": 0.285,
-      "trend": "rising"
-    },
-    {
-      "topic": "Digital Mental Health Interventions",
-      "counts": [
-        15,
-        30,
-        29,
-        33,
-        32,
-        66,
-        75
-      ],
-      "shares": [
-        0.15,
-        0.297,
-        0.29,
-        0.306,
-        0.271,
-        0.49,
-        0.517
-      ],
-      "slope": 0.0524,
-      "recent_share": 0.504,
-      "delta": 0.28,
+      "slope": 0.0573,
+      "recent_share": 0.516,
+      "delta": 0.275,
       "trend": "rising"
     },
     {
       "topic": "Explainable Artificial Intelligence (XAI)",
       "counts": [
-        13,
+        12,
         22,
-        31,
-        37,
-        51,
-        53,
-        65
+        33,
+        35,
+        52,
+        52,
+        64
       ],
       "shares": [
-        0.13,
-        0.218,
-        0.31,
-        0.343,
-        0.431,
-        0.394,
-        0.448
+        0.126,
+        0.231,
+        0.336,
+        0.335,
+        0.441,
+        0.391,
+        0.45
       ],
-      "slope": 0.051,
-      "recent_share": 0.421,
-      "delta": 0.247,
+      "slope": 0.0499,
+      "recent_share": 0.42,
+      "delta": 0.242,
       "trend": "rising"
     },
     {
@@ -390,24 +390,24 @@
       "counts": [
         25,
         34,
-        46,
-        51,
+        44,
+        50,
         66,
         69,
         79
       ],
       "shares": [
-        0.251,
-        0.337,
-        0.461,
-        0.473,
-        0.558,
-        0.512,
-        0.545
+        0.262,
+        0.356,
+        0.448,
+        0.478,
+        0.56,
+        0.519,
+        0.555
       ],
-      "slope": 0.0475,
-      "recent_share": 0.528,
-      "delta": 0.234,
+      "slope": 0.047,
+      "recent_share": 0.537,
+      "delta": 0.228,
       "trend": "rising"
     },
     {
@@ -415,174 +415,49 @@
       "counts": [
         0,
         4,
-        13,
-        7,
-        21,
+        11,
+        5,
+        23,
         28,
-        42
+        39
       ],
       "shares": [
         0.0,
-        0.04,
-        0.13,
-        0.065,
-        0.178,
-        0.208,
-        0.29
+        0.042,
+        0.112,
+        0.048,
+        0.195,
+        0.211,
+        0.274
       ],
-      "slope": 0.0448,
-      "recent_share": 0.249,
-      "delta": 0.229,
+      "slope": 0.0444,
+      "recent_share": 0.242,
+      "delta": 0.222,
       "trend": "rising"
     },
     {
       "topic": "Technology Use by Older Adults",
       "counts": [
         35,
-        41,
+        42,
         58,
-        62,
-        57,
+        61,
+        58,
         66,
-        106
+        109
       ],
       "shares": [
-        0.351,
-        0.406,
-        0.581,
-        0.575,
-        0.482,
-        0.49,
-        0.731
+        0.366,
+        0.44,
+        0.591,
+        0.583,
+        0.492,
+        0.497,
+        0.766
       ],
-      "slope": 0.0432,
-      "recent_share": 0.611,
-      "delta": 0.232,
-      "trend": "rising"
-    },
-    {
-      "topic": "Art, Technology, and Culture",
-      "counts": [
-        18,
-        9,
-        14,
-        18,
-        26,
-        35,
-        62
-      ],
-      "shares": [
-        0.18,
-        0.089,
-        0.14,
-        0.167,
-        0.22,
-        0.26,
-        0.427
-      ],
-      "slope": 0.0415,
-      "recent_share": 0.344,
-      "delta": 0.209,
-      "trend": "rising"
-    },
-    {
-      "topic": "Student Assessment and Feedback",
-      "counts": [
-        71,
-        60,
-        75,
-        79,
-        100,
-        120,
-        113
-      ],
-      "shares": [
-        0.711,
-        0.595,
-        0.751,
-        0.732,
-        0.846,
-        0.891,
-        0.779
-      ],
-      "slope": 0.0318,
-      "recent_share": 0.835,
-      "delta": 0.182,
-      "trend": "rising"
-    },
-    {
-      "topic": "Digital Accessibility for Disabilities",
-      "counts": [
-        53,
-        45,
-        56,
-        65,
-        79,
-        83,
-        95
-      ],
-      "shares": [
-        0.531,
-        0.446,
-        0.561,
-        0.602,
-        0.668,
-        0.616,
-        0.655
-      ],
-      "slope": 0.0292,
-      "recent_share": 0.635,
-      "delta": 0.147,
-      "trend": "rising"
-    },
-    {
-      "topic": "Privacy, Security, and Data Protection",
-      "counts": [
-        62,
-        91,
-        83,
-        97,
-        87,
-        138,
-        122
-      ],
-      "shares": [
-        0.621,
-        0.902,
-        0.831,
-        0.899,
-        0.736,
-        1.025,
-        0.841
-      ],
-      "slope": 0.029,
-      "recent_share": 0.933,
-      "delta": 0.171,
-      "trend": "rising"
-    },
-    {
-      "topic": "3D Shape Modeling and Analysis",
-      "counts": [
-        8,
-        9,
-        11,
-        12,
-        11,
-        21,
-        45
-      ],
-      "shares": [
-        0.08,
-        0.089,
-        0.11,
-        0.111,
-        0.093,
-        0.156,
-        0.31
-      ],
-      "slope": 0.0288,
-      "recent_share": 0.233,
-      "delta": 0.148,
+      "slope": 0.0434,
+      "recent_share": 0.631,
+      "delta": 0.228,
       "trend": "rising"
     },
     {
@@ -592,72 +467,172 @@
         0,
         5,
         12,
-        15,
-        21,
-        20
+        14,
+        22,
+        26
       ],
       "shares": [
         0.0,
         0.0,
-        0.05,
-        0.111,
-        0.127,
-        0.156,
-        0.138
+        0.051,
+        0.115,
+        0.119,
+        0.166,
+        0.183
       ],
-      "slope": 0.0287,
-      "recent_share": 0.147,
-      "delta": 0.147,
+      "slope": 0.0339,
+      "recent_share": 0.174,
+      "delta": 0.174,
       "trend": "rising"
     },
     {
-      "topic": "Topic Modeling",
+      "topic": "3D Shape Modeling and Analysis",
       "counts": [
-        4,
-        0,
-        0,
-        6,
+        8,
+        8,
+        11,
         12,
-        17,
-        24
+        11,
+        21,
+        46
       ],
       "shares": [
-        0.04,
-        0.0,
-        0.0,
-        0.056,
-        0.101,
-        0.126,
-        0.165
+        0.084,
+        0.084,
+        0.112,
+        0.115,
+        0.093,
+        0.158,
+        0.323
       ],
-      "slope": 0.026,
-      "recent_share": 0.146,
-      "delta": 0.126,
+      "slope": 0.0302,
+      "recent_share": 0.24,
+      "delta": 0.156,
+      "trend": "rising"
+    },
+    {
+      "topic": "Student Assessment and Feedback",
+      "counts": [
+        70,
+        59,
+        71,
+        76,
+        101,
+        115,
+        112
+      ],
+      "shares": [
+        0.733,
+        0.618,
+        0.723,
+        0.727,
+        0.857,
+        0.866,
+        0.787
+      ],
+      "slope": 0.0283,
+      "recent_share": 0.827,
+      "delta": 0.151,
+      "trend": "rising"
+    },
+    {
+      "topic": "Privacy, Security, and Data Protection",
+      "counts": [
+        62,
+        92,
+        83,
+        97,
+        89,
+        141,
+        125
+      ],
+      "shares": [
+        0.649,
+        0.964,
+        0.845,
+        0.927,
+        0.755,
+        1.061,
+        0.878
+      ],
+      "slope": 0.0282,
+      "recent_share": 0.97,
+      "delta": 0.163,
+      "trend": "rising"
+    },
+    {
+      "topic": "Art, Technology, and Culture",
+      "counts": [
+        17,
+        9,
+        14,
+        17,
+        28,
+        35,
+        42
+      ],
+      "shares": [
+        0.178,
+        0.094,
+        0.143,
+        0.163,
+        0.238,
+        0.263,
+        0.295
+      ],
+      "slope": 0.028,
+      "recent_share": 0.279,
+      "delta": 0.143,
       "trend": "rising"
     },
     {
       "topic": "Information and Cyber Security",
       "counts": [
-        29,
+        24,
         23,
-        33,
+        28,
+        22,
         25,
-        26,
-        55,
-        63
+        54,
+        60
       ],
       "shares": [
-        0.291,
-        0.228,
-        0.33,
-        0.232,
-        0.22,
-        0.408,
-        0.434
+        0.251,
+        0.241,
+        0.285,
+        0.21,
+        0.212,
+        0.407,
+        0.422
       ],
-      "slope": 0.0242,
-      "recent_share": 0.421,
-      "delta": 0.161,
+      "slope": 0.0276,
+      "recent_share": 0.414,
+      "delta": 0.168,
+      "trend": "rising"
+    },
+    {
+      "topic": "Digital Accessibility for Disabilities",
+      "counts": [
+        57,
+        43,
+        56,
+        62,
+        80,
+        80,
+        100
+      ],
+      "shares": [
+        0.597,
+        0.451,
+        0.57,
+        0.593,
+        0.679,
+        0.602,
+        0.703
+      ],
+      "slope": 0.026,
+      "recent_share": 0.652,
+      "delta": 0.128,
       "trend": "rising"
     },
     {
@@ -666,123 +641,48 @@
         0,
         0,
         6,
-        7,
-        22,
-        16,
-        14
-      ],
-      "shares": [
-        0.0,
-        0.0,
-        0.06,
-        0.065,
-        0.186,
-        0.119,
-        0.097
-      ],
-      "slope": 0.0234,
-      "recent_share": 0.108,
-      "delta": 0.108,
-      "trend": "rising"
-    },
-    {
-      "topic": "Generative Adversarial Networks and Image Synthesis",
-      "counts": [
-        6,
-        0,
-        0,
-        4,
-        22,
-        21,
-        15
-      ],
-      "shares": [
-        0.06,
-        0.0,
-        0.0,
-        0.037,
-        0.186,
-        0.156,
-        0.103
-      ],
-      "slope": 0.0224,
-      "recent_share": 0.13,
-      "delta": 0.1,
-      "trend": "rising"
-    },
-    {
-      "topic": "Design Education and Practice",
-      "counts": [
-        38,
-        54,
-        39,
-        32,
-        41,
-        75,
-        85
-      ],
-      "shares": [
-        0.381,
-        0.535,
-        0.39,
-        0.297,
-        0.347,
-        0.557,
-        0.586
-      ],
-      "slope": 0.022,
-      "recent_share": 0.572,
-      "delta": 0.113,
-      "trend": "rising"
-    },
-    {
-      "topic": "Software Engineering Research",
-      "counts": [
-        6,
-        9,
-        23,
         10,
+        22,
         16,
-        31,
-        29
+        13
       ],
       "shares": [
-        0.06,
-        0.089,
-        0.23,
-        0.093,
-        0.135,
-        0.23,
-        0.2
+        0.0,
+        0.0,
+        0.061,
+        0.096,
+        0.187,
+        0.12,
+        0.091
       ],
-      "slope": 0.0217,
-      "recent_share": 0.215,
-      "delta": 0.141,
+      "slope": 0.0228,
+      "recent_share": 0.105,
+      "delta": 0.105,
       "trend": "rising"
     },
     {
       "topic": "Digital Economy and Work Transformation",
       "counts": [
         4,
-        0,
+        3,
         4,
         15,
-        17,
-        18,
-        15
+        16,
+        19,
+        20
       ],
       "shares": [
-        0.04,
-        0.0,
-        0.04,
-        0.139,
-        0.144,
-        0.134,
-        0.103
+        0.042,
+        0.031,
+        0.041,
+        0.143,
+        0.136,
+        0.143,
+        0.141
       ],
-      "slope": 0.02,
-      "recent_share": 0.118,
-      "delta": 0.098,
+      "slope": 0.022,
+      "recent_share": 0.142,
+      "delta": 0.105,
       "trend": "rising"
     },
     {
@@ -792,72 +692,122 @@
         19,
         10,
         23,
-        27,
+        26,
         20,
-        39
+        40
       ],
       "shares": [
-        0.1,
-        0.188,
-        0.1,
-        0.213,
-        0.228,
-        0.149,
-        0.269
+        0.105,
+        0.199,
+        0.102,
+        0.22,
+        0.221,
+        0.151,
+        0.281
       ],
-      "slope": 0.0199,
-      "recent_share": 0.209,
-      "delta": 0.065,
+      "slope": 0.0197,
+      "recent_share": 0.216,
+      "delta": 0.064,
       "trend": "stable"
     },
     {
-      "topic": "Problem and Project Based Learning",
+      "topic": "Software Engineering Research",
       "counts": [
-        74,
-        66,
-        68,
-        82,
-        81,
-        110,
-        117
+        6,
+        9,
+        23,
+        10,
+        16,
+        29,
+        28
       ],
       "shares": [
-        0.742,
-        0.654,
-        0.681,
-        0.76,
-        0.685,
-        0.817,
-        0.807
+        0.063,
+        0.094,
+        0.234,
+        0.096,
+        0.136,
+        0.218,
+        0.197
       ],
-      "slope": 0.0187,
-      "recent_share": 0.812,
+      "slope": 0.0197,
+      "recent_share": 0.208,
+      "delta": 0.129,
+      "trend": "stable"
+    },
+    {
+      "topic": "Disability Education and Employment",
+      "counts": [
+        10,
+        3,
+        12,
+        4,
+        11,
+        27,
+        23
+      ],
+      "shares": [
+        0.105,
+        0.031,
+        0.122,
+        0.038,
+        0.093,
+        0.203,
+        0.162
+      ],
+      "slope": 0.0174,
+      "recent_share": 0.182,
       "delta": 0.114,
       "trend": "stable"
     },
     {
-      "topic": "Stroke Rehabilitation and Recovery",
+      "topic": "Academic integrity and plagiarism",
       "counts": [
-        9,
+        13,
+        20,
+        31,
+        44,
+        35,
+        38,
+        35
+      ],
+      "shares": [
+        0.136,
+        0.21,
+        0.316,
+        0.421,
+        0.297,
+        0.286,
+        0.246
+      ],
+      "slope": 0.0165,
+      "recent_share": 0.266,
+      "delta": 0.093,
+      "trend": "stable"
+    },
+    {
+      "topic": "Information Retrieval and Search Behavior",
+      "counts": [
+        12,
         8,
-        9,
-        11,
-        10,
-        17,
+        12,
+        6,
+        5,
+        25,
         33
       ],
       "shares": [
-        0.09,
-        0.079,
-        0.09,
-        0.102,
-        0.085,
         0.126,
-        0.228
+        0.084,
+        0.122,
+        0.057,
+        0.042,
+        0.188,
+        0.232
       ],
-      "slope": 0.018,
-      "recent_share": 0.177,
-      "delta": 0.092,
+      "slope": 0.0159,
+      "recent_share": 0.21,
+      "delta": 0.105,
       "trend": "stable"
     },
     {
@@ -867,72 +817,197 @@
         7,
         8,
         7,
-        16,
-        13,
+        15,
+        12,
         17
       ],
       "shares": [
         0.0,
-        0.069,
-        0.08,
-        0.065,
-        0.135,
-        0.097,
-        0.117
+        0.073,
+        0.081,
+        0.067,
+        0.127,
+        0.09,
+        0.119
       ],
-      "slope": 0.0165,
-      "recent_share": 0.107,
-      "delta": 0.073,
+      "slope": 0.0156,
+      "recent_share": 0.104,
+      "delta": 0.068,
       "trend": "stable"
     },
     {
-      "topic": "Academic integrity and plagiarism",
+      "topic": "Problem and Project Based Learning",
       "counts": [
-        15,
-        20,
-        31,
-        42,
-        36,
-        37,
-        36
+        71,
+        67,
+        67,
+        80,
+        80,
+        108,
+        116
       ],
       "shares": [
-        0.15,
-        0.198,
-        0.31,
-        0.389,
-        0.304,
-        0.275,
-        0.248
+        0.743,
+        0.702,
+        0.682,
+        0.765,
+        0.679,
+        0.813,
+        0.815
       ],
-      "slope": 0.0158,
-      "recent_share": 0.262,
-      "delta": 0.088,
+      "slope": 0.0155,
+      "recent_share": 0.814,
+      "delta": 0.092,
       "trend": "stable"
     },
     {
-      "topic": "Disability Education and Employment",
+      "topic": "Stroke Rehabilitation and Recovery",
       "counts": [
-        11,
-        4,
-        13,
+        9,
+        8,
+        9,
         7,
-        11,
-        27,
-        23
+        10,
+        17,
+        30
       ],
       "shares": [
-        0.11,
-        0.04,
-        0.13,
-        0.065,
-        0.093,
-        0.2,
-        0.159
+        0.094,
+        0.084,
+        0.092,
+        0.067,
+        0.085,
+        0.128,
+        0.211
       ],
       "slope": 0.0154,
-      "recent_share": 0.179,
-      "delta": 0.104,
+      "recent_share": 0.169,
+      "delta": 0.08,
+      "trend": "stable"
+    },
+    {
+      "topic": "Design Education and Practice",
+      "counts": [
+        39,
+        49,
+        39,
+        30,
+        43,
+        74,
+        75
+      ],
+      "shares": [
+        0.408,
+        0.514,
+        0.397,
+        0.287,
+        0.365,
+        0.557,
+        0.527
+      ],
+      "slope": 0.0147,
+      "recent_share": 0.542,
+      "delta": 0.081,
+      "trend": "stable"
+    },
+    {
+      "topic": "LGBTQ Health, Identity, and Policy",
+      "counts": [
+        0,
+        5,
+        13,
+        7,
+        4,
+        14,
+        18
+      ],
+      "shares": [
+        0.0,
+        0.052,
+        0.132,
+        0.067,
+        0.034,
+        0.105,
+        0.126
+      ],
+      "slope": 0.0138,
+      "recent_share": 0.115,
+      "delta": 0.089,
+      "trend": "stable"
+    },
+    {
+      "topic": "Emotion and Mood Recognition",
+      "counts": [
+        20,
+        21,
+        28,
+        29,
+        41,
+        42,
+        34
+      ],
+      "shares": [
+        0.209,
+        0.22,
+        0.285,
+        0.277,
+        0.348,
+        0.316,
+        0.239
+      ],
+      "slope": 0.0123,
+      "recent_share": 0.277,
+      "delta": 0.063,
+      "trend": "stable"
+    },
+    {
+      "topic": "Hearing Impairment and Communication",
+      "counts": [
+        5,
+        8,
+        3,
+        4,
+        12,
+        11,
+        20
+      ],
+      "shares": [
+        0.052,
+        0.084,
+        0.031,
+        0.038,
+        0.102,
+        0.083,
+        0.141
+      ],
+      "slope": 0.012,
+      "recent_share": 0.112,
+      "delta": 0.044,
+      "trend": "stable"
+    },
+    {
+      "topic": "International Student and Expatriate Challenges",
+      "counts": [
+        3,
+        14,
+        0,
+        6,
+        12,
+        23,
+        13
+      ],
+      "shares": [
+        0.031,
+        0.147,
+        0.0,
+        0.057,
+        0.102,
+        0.173,
+        0.091
+      ],
+      "slope": 0.0119,
+      "recent_share": 0.132,
+      "delta": 0.043,
       "trend": "stable"
     },
     {
@@ -944,295 +1019,120 @@
         14,
         15,
         23,
-        30
+        28
       ],
       "shares": [
-        0.12,
-        0.119,
-        0.11,
-        0.13,
+        0.126,
+        0.126,
+        0.112,
+        0.134,
         0.127,
-        0.171,
-        0.207
+        0.173,
+        0.197
       ],
-      "slope": 0.0136,
-      "recent_share": 0.189,
-      "delta": 0.07,
-      "trend": "stable"
-    },
-    {
-      "topic": "Information Retrieval and Search Behavior",
-      "counts": [
-        12,
-        9,
-        12,
-        6,
-        5,
-        25,
-        30
-      ],
-      "shares": [
-        0.12,
-        0.089,
-        0.12,
-        0.056,
-        0.042,
-        0.186,
-        0.207
-      ],
-      "slope": 0.0135,
-      "recent_share": 0.197,
-      "delta": 0.092,
+      "slope": 0.0115,
+      "recent_share": 0.185,
+      "delta": 0.059,
       "trend": "stable"
     },
     {
       "topic": "Teacher Professional Development and Motivation",
       "counts": [
-        24,
-        22,
-        39,
-        26,
+        23,
+        23,
+        38,
+        27,
         35,
-        51,
-        42
+        50,
+        41
       ],
       "shares": [
         0.241,
-        0.218,
-        0.39,
         0.241,
-        0.296,
-        0.379,
-        0.29
+        0.387,
+        0.258,
+        0.297,
+        0.376,
+        0.288
       ],
-      "slope": 0.0134,
-      "recent_share": 0.335,
-      "delta": 0.105,
-      "trend": "stable"
-    },
-    {
-      "topic": "Hearing Impairment and Communication",
-      "counts": [
-        6,
-        8,
-        3,
-        4,
-        12,
-        11,
-        23
-      ],
-      "shares": [
-        0.06,
-        0.079,
-        0.03,
-        0.037,
-        0.101,
-        0.082,
-        0.159
-      ],
-      "slope": 0.0134,
-      "recent_share": 0.12,
-      "delta": 0.051,
-      "trend": "stable"
-    },
-    {
-      "topic": "International Student and Expatriate Challenges",
-      "counts": [
-        3,
-        14,
-        0,
-        6,
-        12,
-        24,
-        13
-      ],
-      "shares": [
-        0.03,
-        0.139,
-        0.0,
-        0.056,
-        0.101,
-        0.178,
-        0.09
-      ],
-      "slope": 0.0128,
-      "recent_share": 0.134,
-      "delta": 0.05,
-      "trend": "stable"
-    },
-    {
-      "topic": "Human Motion and Animation",
-      "counts": [
-        13,
-        4,
-        17,
-        18,
-        17,
-        22,
-        25
-      ],
-      "shares": [
-        0.13,
-        0.04,
-        0.17,
-        0.167,
-        0.144,
-        0.163,
-        0.172
-      ],
-      "slope": 0.0124,
-      "recent_share": 0.167,
-      "delta": 0.082,
+      "slope": 0.0115,
+      "recent_share": 0.332,
+      "delta": 0.091,
       "trend": "stable"
     },
     {
       "topic": "Speech and dialogue systems",
       "counts": [
-        29,
-        21,
-        22,
-        32,
-        38,
-        28,
-        54
-      ],
-      "shares": [
-        0.291,
-        0.208,
-        0.22,
-        0.297,
-        0.321,
-        0.208,
-        0.372
-      ],
-      "slope": 0.0123,
-      "recent_share": 0.29,
-      "delta": 0.04,
-      "trend": "stable"
-    },
-    {
-      "topic": "Emotion and Mood Recognition",
-      "counts": [
-        20,
-        22,
-        28,
-        30,
-        42,
-        42,
-        32
-      ],
-      "shares": [
-        0.2,
-        0.218,
-        0.28,
-        0.278,
-        0.355,
-        0.312,
-        0.221
-      ],
-      "slope": 0.0116,
-      "recent_share": 0.267,
-      "delta": 0.057,
-      "trend": "stable"
-    },
-    {
-      "topic": "Spam and Phishing Detection",
-      "counts": [
-        9,
-        8,
-        0,
-        0,
-        15,
+        26,
         19,
-        16
+        21,
+        33,
+        38,
+        29,
+        47
       ],
       "shares": [
-        0.09,
-        0.079,
-        0.0,
-        0.0,
-        0.127,
-        0.141,
-        0.11
+        0.272,
+        0.199,
+        0.214,
+        0.315,
+        0.322,
+        0.218,
+        0.33
       ],
-      "slope": 0.0111,
-      "recent_share": 0.126,
-      "delta": 0.041,
+      "slope": 0.0114,
+      "recent_share": 0.274,
+      "delta": 0.039,
       "trend": "stable"
     },
     {
       "topic": "Multilingual Education and Policy",
       "counts": [
         15,
-        12,
-        14,
-        6,
-        27,
-        32,
-        21
-      ],
-      "shares": [
-        0.15,
-        0.119,
-        0.14,
-        0.056,
-        0.228,
-        0.238,
-        0.145
-      ],
-      "slope": 0.0111,
-      "recent_share": 0.192,
-      "delta": 0.057,
-      "trend": "stable"
-    },
-    {
-      "topic": "Diverse Music Education Insights",
-      "counts": [
-        3,
-        4,
-        4,
+        10,
         15,
-        17,
-        0,
-        18
+        6,
+        25,
+        34,
+        20
       ],
       "shares": [
-        0.03,
-        0.04,
-        0.04,
-        0.139,
-        0.144,
-        0.0,
-        0.124
+        0.157,
+        0.105,
+        0.153,
+        0.057,
+        0.212,
+        0.256,
+        0.141
       ],
-      "slope": 0.0109,
-      "recent_share": 0.062,
-      "delta": 0.027,
+      "slope": 0.0112,
+      "recent_share": 0.199,
+      "delta": 0.068,
       "trend": "stable"
     },
     {
-      "topic": "Digital Education and Society",
+      "topic": "Sentiment Analysis and Opinion Mining",
       "counts": [
-        35,
-        23,
-        35,
-        44,
-        52,
-        38,
-        56
+        6,
+        3,
+        6,
+        12,
+        19,
+        16,
+        10
       ],
       "shares": [
-        0.351,
-        0.228,
-        0.35,
-        0.408,
-        0.44,
-        0.282,
-        0.386
+        0.063,
+        0.031,
+        0.061,
+        0.115,
+        0.161,
+        0.12,
+        0.07
       ],
-      "slope": 0.0108,
-      "recent_share": 0.334,
-      "delta": 0.044,
+      "slope": 0.0107,
+      "recent_share": 0.095,
+      "delta": 0.048,
       "trend": "stable"
     },
     {
@@ -1248,41 +1148,41 @@
       ],
       "shares": [
         0.0,
-        0.089,
-        0.11,
-        0.065,
-        0.101,
-        0.097,
-        0.097
+        0.094,
+        0.112,
+        0.067,
+        0.102,
+        0.098,
+        0.098
       ],
-      "slope": 0.0106,
-      "recent_share": 0.097,
-      "delta": 0.053,
+      "slope": 0.0104,
+      "recent_share": 0.098,
+      "delta": 0.051,
       "trend": "stable"
     },
     {
-      "topic": "Digital Marketing and Social Media",
+      "topic": "Spam and Phishing Detection",
       "counts": [
-        20,
-        31,
+        9,
+        8,
+        0,
+        0,
+        15,
         18,
-        24,
-        35,
-        39,
-        39
+        16
       ],
       "shares": [
-        0.2,
-        0.307,
-        0.18,
-        0.222,
-        0.296,
-        0.29,
-        0.269
+        0.094,
+        0.084,
+        0.0,
+        0.0,
+        0.127,
+        0.136,
+        0.112
       ],
-      "slope": 0.0103,
-      "recent_share": 0.279,
-      "delta": 0.026,
+      "slope": 0.0102,
+      "recent_share": 0.124,
+      "delta": 0.035,
       "trend": "stable"
     },
     {
@@ -1291,73 +1191,48 @@
         9,
         9,
         0,
-        9,
-        15,
+        6,
+        13,
         16,
-        18
+        19
       ],
       "shares": [
-        0.09,
-        0.089,
+        0.094,
+        0.094,
         0.0,
-        0.083,
-        0.127,
-        0.119,
-        0.124
+        0.057,
+        0.11,
+        0.12,
+        0.134
       ],
-      "slope": 0.0103,
-      "recent_share": 0.121,
-      "delta": 0.032,
+      "slope": 0.0101,
+      "recent_share": 0.127,
+      "delta": 0.033,
       "trend": "stable"
     },
     {
-      "topic": "Software Engineering Techniques and Practices",
+      "topic": "Hand Gesture Recognition Systems",
       "counts": [
-        8,
-        14,
-        9,
-        16,
-        16,
-        11,
-        28
+        29,
+        22,
+        25,
+        31,
+        32,
+        45,
+        44
       ],
       "shares": [
-        0.08,
-        0.139,
-        0.09,
-        0.148,
-        0.135,
-        0.082,
-        0.193
+        0.304,
+        0.231,
+        0.255,
+        0.296,
+        0.271,
+        0.339,
+        0.309
       ],
-      "slope": 0.0096,
-      "recent_share": 0.138,
-      "delta": 0.028,
-      "trend": "stable"
-    },
-    {
-      "topic": "Sentiment Analysis and Opinion Mining",
-      "counts": [
-        8,
-        3,
-        4,
-        12,
-        20,
-        17,
-        9
-      ],
-      "shares": [
-        0.08,
-        0.03,
-        0.04,
-        0.111,
-        0.169,
-        0.126,
-        0.062
-      ],
-      "slope": 0.0095,
-      "recent_share": 0.094,
-      "delta": 0.039,
+      "slope": 0.0088,
+      "recent_share": 0.324,
+      "delta": 0.056,
       "trend": "stable"
     },
     {
@@ -1366,173 +1241,573 @@
         10,
         3,
         7,
-        18,
+        17,
         9,
-        18,
+        17,
         17
       ],
       "shares": [
-        0.1,
-        0.03,
-        0.07,
-        0.167,
+        0.105,
+        0.031,
+        0.071,
+        0.163,
         0.076,
-        0.134,
-        0.117
+        0.128,
+        0.119
       ],
-      "slope": 0.0095,
-      "recent_share": 0.126,
-      "delta": 0.06,
-      "trend": "stable"
-    },
-    {
-      "topic": "Mobile Health and mHealth Applications",
-      "counts": [
-        20,
-        14,
-        18,
-        20,
-        21,
-        35,
-        30
-      ],
-      "shares": [
-        0.2,
-        0.139,
-        0.18,
-        0.185,
-        0.178,
-        0.26,
-        0.207
-      ],
-      "slope": 0.0093,
-      "recent_share": 0.233,
-      "delta": 0.064,
-      "trend": "stable"
-    },
-    {
-      "topic": "Creativity in Education and Neuroscience",
-      "counts": [
-        24,
-        20,
-        15,
-        21,
-        16,
-        38,
-        39
-      ],
-      "shares": [
-        0.241,
-        0.198,
-        0.15,
-        0.195,
-        0.135,
-        0.282,
-        0.269
-      ],
-      "slope": 0.0085,
-      "recent_share": 0.275,
-      "delta": 0.056,
+      "slope": 0.0086,
+      "recent_share": 0.123,
+      "delta": 0.055,
       "trend": "stable"
     },
     {
       "topic": "Doctoral Education Challenges and Solutions",
       "counts": [
         18,
-        23,
-        12,
+        21,
+        11,
+        21,
+        26,
         27,
-        25,
-        27,
-        35
+        34
       ],
       "shares": [
-        0.18,
-        0.228,
-        0.12,
-        0.25,
-        0.211,
-        0.2,
-        0.241
+        0.188,
+        0.22,
+        0.112,
+        0.201,
+        0.221,
+        0.203,
+        0.239
       ],
-      "slope": 0.0078,
+      "slope": 0.0081,
       "recent_share": 0.221,
-      "delta": 0.016,
+      "delta": 0.017,
       "trend": "stable"
     },
     {
-      "topic": "Memory Processes and Influences",
+      "topic": "Digital Education and Society",
       "counts": [
-        11,
-        28,
-        13,
-        20,
-        33,
-        19,
-        31
+        35,
+        24,
+        34,
+        43,
+        52,
+        38,
+        55
       ],
       "shares": [
-        0.11,
-        0.278,
-        0.13,
-        0.185,
-        0.279,
-        0.141,
-        0.214
+        0.366,
+        0.252,
+        0.346,
+        0.411,
+        0.441,
+        0.286,
+        0.386
       ],
-      "slope": 0.0067,
-      "recent_share": 0.177,
-      "delta": -0.017,
+      "slope": 0.008,
+      "recent_share": 0.336,
+      "delta": 0.027,
+      "trend": "stable"
+    },
+    {
+      "topic": "Creativity in Education and Neuroscience",
+      "counts": [
+        23,
+        18,
+        15,
+        24,
+        15,
+        38,
+        37
+      ],
+      "shares": [
+        0.241,
+        0.189,
+        0.153,
+        0.229,
+        0.127,
+        0.286,
+        0.26
+      ],
+      "slope": 0.008,
+      "recent_share": 0.273,
+      "delta": 0.058,
+      "trend": "stable"
+    },
+    {
+      "topic": "Software Engineering Techniques and Practices",
+      "counts": [
+        8,
+        13,
+        8,
+        16,
+        16,
+        11,
+        25
+      ],
+      "shares": [
+        0.084,
+        0.136,
+        0.081,
+        0.153,
+        0.136,
+        0.083,
+        0.176
+      ],
+      "slope": 0.008,
+      "recent_share": 0.13,
+      "delta": 0.019,
+      "trend": "stable"
+    },
+    {
+      "topic": "Digital Marketing and Social Media",
+      "counts": [
+        21,
+        31,
+        18,
+        21,
+        36,
+        39,
+        38
+      ],
+      "shares": [
+        0.22,
+        0.325,
+        0.183,
+        0.201,
+        0.305,
+        0.294,
+        0.267
+      ],
+      "slope": 0.0072,
+      "recent_share": 0.28,
+      "delta": 0.008,
+      "trend": "stable"
+    },
+    {
+      "topic": "Human Motion and Animation",
+      "counts": [
+        12,
+        7,
+        17,
+        18,
+        15,
+        22,
+        20
+      ],
+      "shares": [
+        0.126,
+        0.073,
+        0.173,
+        0.172,
+        0.127,
+        0.166,
+        0.141
+      ],
+      "slope": 0.0066,
+      "recent_share": 0.153,
+      "delta": 0.054,
       "trend": "stable"
     },
     {
       "topic": "Student Stress and Coping",
       "counts": [
         4,
-        7,
-        5,
+        8,
+        4,
         12,
         14,
         17,
         6
       ],
       "shares": [
-        0.04,
-        0.069,
-        0.05,
-        0.111,
-        0.118,
-        0.126,
-        0.041
+        0.042,
+        0.084,
+        0.041,
+        0.115,
+        0.119,
+        0.128,
+        0.042
       ],
-      "slope": 0.0066,
-      "recent_share": 0.084,
-      "delta": 0.029,
+      "slope": 0.0059,
+      "recent_share": 0.085,
+      "delta": 0.022,
+      "trend": "stable"
+    },
+    {
+      "topic": "Memory Processes and Influences",
+      "counts": [
+        15,
+        24,
+        15,
+        22,
+        33,
+        17,
+        34
+      ],
+      "shares": [
+        0.157,
+        0.252,
+        0.153,
+        0.21,
+        0.28,
+        0.128,
+        0.239
+      ],
+      "slope": 0.0045,
+      "recent_share": 0.183,
+      "delta": -0.021,
+      "trend": "stable"
+    },
+    {
+      "topic": "Mobile Health and mHealth Applications",
+      "counts": [
+        19,
+        16,
+        18,
+        20,
+        21,
+        35,
+        25
+      ],
+      "shares": [
+        0.199,
+        0.168,
+        0.183,
+        0.191,
+        0.178,
+        0.263,
+        0.176
+      ],
+      "slope": 0.0041,
+      "recent_share": 0.22,
+      "delta": 0.036,
+      "trend": "stable"
+    },
+    {
+      "topic": "Mentoring and Academic Development",
+      "counts": [
+        10,
+        11,
+        11,
+        15,
+        14,
+        21,
+        15
+      ],
+      "shares": [
+        0.105,
+        0.115,
+        0.112,
+        0.143,
+        0.119,
+        0.158,
+        0.105
+      ],
+      "slope": 0.0033,
+      "recent_share": 0.132,
+      "delta": 0.022,
+      "trend": "stable"
+    },
+    {
+      "topic": "Second Language Acquisition and Learning",
+      "counts": [
+        8,
+        9,
+        5,
+        8,
+        14,
+        10,
+        14
+      ],
+      "shares": [
+        0.084,
+        0.094,
+        0.051,
+        0.076,
+        0.119,
+        0.075,
+        0.098
+      ],
+      "slope": 0.0026,
+      "recent_share": 0.086,
+      "delta": -0.003,
       "trend": "stable"
     },
     {
       "topic": "Critical Race Theory in Education",
       "counts": [
-        28,
+        29,
         42,
         37,
         43,
-        54,
         53,
+        54,
         46
       ],
       "shares": [
-        0.281,
-        0.416,
-        0.37,
-        0.399,
-        0.457,
-        0.394,
-        0.317
+        0.304,
+        0.44,
+        0.377,
+        0.411,
+        0.45,
+        0.407,
+        0.323
       ],
-      "slope": 0.0054,
-      "recent_share": 0.356,
-      "delta": 0.007,
+      "slope": 0.0023,
+      "recent_share": 0.365,
+      "delta": -0.007,
+      "trend": "stable"
+    },
+    {
+      "topic": "Educational Robotics and Engineering",
+      "counts": [
+        21,
+        21,
+        19,
+        18,
+        36,
+        30,
+        27
+      ],
+      "shares": [
+        0.22,
+        0.22,
+        0.194,
+        0.172,
+        0.305,
+        0.226,
+        0.19
+      ],
+      "slope": 0.0012,
+      "recent_share": 0.208,
+      "delta": -0.012,
+      "trend": "stable"
+    },
+    {
+      "topic": "Engineering Education and Pedagogy",
+      "counts": [
+        67,
+        81,
+        94,
+        89,
+        112,
+        109,
+        104
+      ],
+      "shares": [
+        0.702,
+        0.849,
+        0.957,
+        0.851,
+        0.95,
+        0.821,
+        0.731
+      ],
+      "slope": 0.0009,
+      "recent_share": 0.776,
+      "delta": 0.001,
+      "trend": "stable"
+    },
+    {
+      "topic": "Additive Manufacturing and 3D Printing Technologies",
+      "counts": [
+        13,
+        15,
+        20,
+        8,
+        21,
+        29,
+        15
+      ],
+      "shares": [
+        0.136,
+        0.157,
+        0.204,
+        0.076,
+        0.178,
+        0.218,
+        0.105
+      ],
+      "slope": 0.0001,
+      "recent_share": 0.162,
+      "delta": 0.015,
+      "trend": "stable"
+    },
+    {
+      "topic": "Digital Storytelling and Education",
+      "counts": [
+        16,
+        5,
+        10,
+        10,
+        16,
+        10,
+        20
+      ],
+      "shares": [
+        0.168,
+        0.052,
+        0.102,
+        0.096,
+        0.136,
+        0.075,
+        0.141
+      ],
+      "slope": -0.0,
+      "recent_share": 0.108,
+      "delta": -0.002,
+      "trend": "stable"
+    },
+    {
+      "topic": "English Language Learning and Teaching",
+      "counts": [
+        24,
+        15,
+        9,
+        19,
+        25,
+        29,
+        24
+      ],
+      "shares": [
+        0.251,
+        0.157,
+        0.092,
+        0.182,
+        0.212,
+        0.218,
+        0.169
+      ],
+      "slope": -0.0001,
+      "recent_share": 0.194,
+      "delta": -0.011,
+      "trend": "stable"
+    },
+    {
+      "topic": "Team Dynamics and Performance",
+      "counts": [
+        15,
+        10,
+        5,
+        24,
+        21,
+        10,
+        19
+      ],
+      "shares": [
+        0.157,
+        0.105,
+        0.051,
+        0.229,
+        0.178,
+        0.075,
+        0.134
+      ],
+      "slope": -0.0001,
+      "recent_share": 0.105,
+      "delta": -0.026,
+      "trend": "stable"
+    },
+    {
+      "topic": "Assistive Technology in Communication and Mobility",
+      "counts": [
+        44,
+        42,
+        38,
+        37,
+        42,
+        66,
+        61
+      ],
+      "shares": [
+        0.461,
+        0.44,
+        0.387,
+        0.354,
+        0.356,
+        0.497,
+        0.429
+      ],
+      "slope": -0.0005,
+      "recent_share": 0.463,
+      "delta": 0.012,
+      "trend": "stable"
+    },
+    {
+      "topic": "Autism Spectrum Disorder Research",
+      "counts": [
+        18,
+        23,
+        8,
+        26,
+        24,
+        23,
+        25
+      ],
+      "shares": [
+        0.188,
+        0.241,
+        0.081,
+        0.249,
+        0.204,
+        0.173,
+        0.176
+      ],
+      "slope": -0.0018,
+      "recent_share": 0.174,
+      "delta": -0.04,
+      "trend": "stable"
+    },
+    {
+      "topic": "Digital Games and Media",
+      "counts": [
+        46,
+        48,
+        67,
+        64,
+        62,
+        77,
+        66
+      ],
+      "shares": [
+        0.482,
+        0.503,
+        0.682,
+        0.612,
+        0.526,
+        0.58,
+        0.464
+      ],
+      "slope": -0.002,
+      "recent_share": 0.522,
+      "delta": 0.03,
+      "trend": "stable"
+    },
+    {
+      "topic": "Context-Aware Activity Recognition Systems",
+      "counts": [
+        17,
+        8,
+        11,
+        12,
+        21,
+        16,
+        16
+      ],
+      "shares": [
+        0.178,
+        0.084,
+        0.112,
+        0.115,
+        0.178,
+        0.12,
+        0.112
+      ],
+      "slope": -0.0021,
+      "recent_share": 0.116,
+      "delta": -0.015,
       "trend": "stable"
     },
     {
@@ -1540,374 +1815,49 @@
       "counts": [
         44,
         30,
-        36,
-        64,
-        53,
-        58,
-        54
+        35,
+        62,
+        54,
+        57,
+        47
       ],
       "shares": [
-        0.441,
-        0.297,
-        0.36,
+        0.461,
+        0.314,
+        0.356,
         0.593,
-        0.448,
-        0.431,
-        0.372
+        0.458,
+        0.429,
+        0.33
       ],
-      "slope": 0.0053,
-      "recent_share": 0.401,
-      "delta": 0.032,
-      "trend": "stable"
-    },
-    {
-      "topic": "Mentoring and Academic Development",
-      "counts": [
-        11,
-        11,
-        12,
-        16,
-        14,
-        22,
-        16
-      ],
-      "shares": [
-        0.11,
-        0.109,
-        0.12,
-        0.148,
-        0.118,
-        0.163,
-        0.11
-      ],
-      "slope": 0.0038,
-      "recent_share": 0.137,
-      "delta": 0.027,
-      "trend": "stable"
-    },
-    {
-      "topic": "Engineering Education and Pedagogy",
-      "counts": [
-        69,
-        82,
-        95,
-        89,
-        111,
-        109,
-        106
-      ],
-      "shares": [
-        0.691,
-        0.813,
-        0.951,
-        0.825,
-        0.939,
-        0.809,
-        0.731
-      ],
-      "slope": 0.0036,
-      "recent_share": 0.77,
-      "delta": 0.018,
-      "trend": "stable"
-    },
-    {
-      "topic": "English Language Learning and Teaching",
-      "counts": [
-        21,
-        16,
-        10,
-        19,
-        26,
-        29,
-        24
-      ],
-      "shares": [
-        0.21,
-        0.159,
-        0.1,
-        0.176,
-        0.22,
-        0.215,
-        0.165
-      ],
-      "slope": 0.0035,
-      "recent_share": 0.19,
-      "delta": 0.006,
-      "trend": "stable"
-    },
-    {
-      "topic": "Educational Robotics and Engineering",
-      "counts": [
-        21,
-        20,
-        21,
-        19,
-        36,
-        30,
-        28
-      ],
-      "shares": [
-        0.21,
-        0.198,
-        0.21,
-        0.176,
-        0.304,
-        0.223,
-        0.193
-      ],
-      "slope": 0.0033,
-      "recent_share": 0.208,
-      "delta": 0.004,
-      "trend": "stable"
-    },
-    {
-      "topic": "Additive Manufacturing and 3D Printing Technologies",
-      "counts": [
-        16,
-        14,
-        20,
-        8,
-        22,
-        29,
-        21
-      ],
-      "shares": [
-        0.16,
-        0.139,
-        0.2,
-        0.074,
-        0.186,
-        0.215,
-        0.145
-      ],
-      "slope": 0.0033,
-      "recent_share": 0.18,
-      "delta": 0.03,
-      "trend": "stable"
-    },
-    {
-      "topic": "Digital Storytelling and Education",
-      "counts": [
-        15,
-        5,
-        10,
-        11,
-        17,
-        11,
-        21
-      ],
-      "shares": [
-        0.15,
-        0.05,
-        0.1,
-        0.102,
-        0.144,
-        0.082,
-        0.145
-      ],
-      "slope": 0.0033,
-      "recent_share": 0.113,
-      "delta": 0.013,
-      "trend": "stable"
-    },
-    {
-      "topic": "Second Language Acquisition and Learning",
-      "counts": [
-        8,
-        11,
-        5,
-        8,
-        14,
-        10,
-        16
-      ],
-      "shares": [
-        0.08,
-        0.109,
-        0.05,
-        0.074,
-        0.118,
-        0.074,
-        0.11
-      ],
-      "slope": 0.0031,
-      "recent_share": 0.092,
-      "delta": -0.003,
-      "trend": "stable"
-    },
-    {
-      "topic": "Stress and Burnout Research",
-      "counts": [
-        7,
-        5,
-        12,
-        4,
-        10,
-        10,
-        12
-      ],
-      "shares": [
-        0.07,
-        0.05,
-        0.12,
-        0.037,
-        0.085,
-        0.074,
-        0.083
-      ],
-      "slope": 0.0019,
-      "recent_share": 0.079,
-      "delta": 0.018,
-      "trend": "stable"
-    },
-    {
-      "topic": "Writing and Handwriting Education",
-      "counts": [
-        6,
-        12,
-        11,
-        5,
-        19,
-        10,
-        13
-      ],
-      "shares": [
-        0.06,
-        0.119,
-        0.11,
-        0.046,
-        0.161,
-        0.074,
-        0.09
-      ],
-      "slope": 0.0018,
-      "recent_share": 0.082,
+      "slope": -0.0022,
+      "recent_share": 0.38,
       "delta": -0.008,
       "trend": "stable"
     },
     {
-      "topic": "Educational Technology and Assessment",
+      "topic": "Architecture and Computational Design",
       "counts": [
-        12,
-        16,
-        23,
-        25,
-        22,
-        17,
-        24
-      ],
-      "shares": [
-        0.12,
-        0.159,
-        0.23,
-        0.232,
-        0.186,
-        0.126,
-        0.165
-      ],
-      "slope": 0.0009,
-      "recent_share": 0.146,
-      "delta": 0.006,
-      "trend": "stable"
-    },
-    {
-      "topic": "Advanced Sensor and Energy Harvesting Materials",
-      "counts": [
-        6,
-        10,
-        14,
-        4,
-        6,
-        12,
-        14
-      ],
-      "shares": [
-        0.06,
-        0.099,
-        0.14,
-        0.037,
-        0.051,
-        0.089,
-        0.097
-      ],
-      "slope": 0.0001,
-      "recent_share": 0.093,
-      "delta": 0.013,
-      "trend": "stable"
-    },
-    {
-      "topic": "Autism Spectrum Disorder Research",
-      "counts": [
-        17,
-        25,
-        8,
-        26,
-        24,
-        22,
-        27
-      ],
-      "shares": [
-        0.17,
-        0.248,
-        0.08,
-        0.241,
-        0.203,
-        0.163,
-        0.186
-      ],
-      "slope": 0.0,
-      "recent_share": 0.174,
-      "delta": -0.035,
-      "trend": "stable"
-    },
-    {
-      "topic": "Digital Communication and Language",
-      "counts": [
+        15,
+        0,
+        18,
         7,
-        4,
-        11,
-        17,
+        24,
         16,
-        11,
-        5
+        7
       ],
       "shares": [
-        0.07,
-        0.04,
-        0.11,
-        0.158,
-        0.135,
-        0.082,
-        0.034
+        0.157,
+        0.0,
+        0.183,
+        0.067,
+        0.204,
+        0.12,
+        0.049
       ],
-      "slope": 0.0,
-      "recent_share": 0.058,
-      "delta": 0.003,
-      "trend": "stable"
-    },
-    {
-      "topic": "Motor Control and Adaptation",
-      "counts": [
-        10,
-        8,
-        4,
-        8,
-        9,
-        4,
-        17
-      ],
-      "shares": [
-        0.1,
-        0.079,
-        0.04,
-        0.074,
-        0.076,
-        0.03,
-        0.117
-      ],
-      "slope": -0.0004,
-      "recent_share": 0.074,
-      "delta": -0.016,
+      "slope": -0.0022,
+      "recent_share": 0.084,
+      "delta": 0.006,
       "trend": "stable"
     },
     {
@@ -1916,123 +1866,98 @@
         8,
         7,
         14,
-        17,
+        16,
         5,
         8,
-        16
+        15
       ],
       "shares": [
-        0.08,
-        0.069,
-        0.14,
-        0.158,
+        0.084,
+        0.073,
+        0.143,
+        0.153,
         0.042,
-        0.059,
-        0.11
+        0.06,
+        0.105
       ],
-      "slope": -0.001,
-      "recent_share": 0.084,
-      "delta": 0.01,
+      "slope": -0.0023,
+      "recent_share": 0.082,
+      "delta": 0.004,
       "trend": "stable"
     },
     {
-      "topic": "Hand Gesture Recognition Systems",
+      "topic": "Educational Technology and Assessment",
       "counts": [
-        30,
+        11,
+        17,
+        21,
+        20,
         22,
-        24,
-        32,
-        33,
-        45,
-        29
+        15,
+        20
       ],
       "shares": [
-        0.301,
-        0.218,
-        0.24,
-        0.297,
-        0.279,
-        0.334,
-        0.2
+        0.115,
+        0.178,
+        0.214,
+        0.191,
+        0.187,
+        0.113,
+        0.141
       ],
-      "slope": -0.0011,
-      "recent_share": 0.267,
-      "delta": 0.008,
+      "slope": -0.0028,
+      "recent_share": 0.127,
+      "delta": -0.019,
       "trend": "stable"
     },
     {
-      "topic": "Assistive Technology in Communication and Mobility",
+      "topic": "Language Development and Disorders",
       "counts": [
-        47,
-        38,
-        38,
-        37,
-        42,
-        67,
-        56
+        10,
+        13,
+        17,
+        18,
+        12,
+        20,
+        13
       ],
       "shares": [
-        0.471,
-        0.377,
-        0.38,
-        0.343,
-        0.355,
-        0.497,
-        0.386
+        0.105,
+        0.136,
+        0.173,
+        0.172,
+        0.102,
+        0.151,
+        0.091
       ],
-      "slope": -0.0014,
-      "recent_share": 0.442,
-      "delta": 0.018,
-      "trend": "stable"
-    },
-    {
-      "topic": "Child Development and Digital Technology",
-      "counts": [
-        31,
-        42,
-        48,
-        56,
-        45,
-        49,
-        53
-      ],
-      "shares": [
-        0.311,
-        0.416,
-        0.481,
-        0.519,
-        0.38,
-        0.364,
-        0.365
-      ],
-      "slope": -0.0015,
-      "recent_share": 0.364,
+      "slope": -0.003,
+      "recent_share": 0.121,
       "delta": 0.001,
       "trend": "stable"
     },
     {
-      "topic": "Context-Aware Activity Recognition Systems",
+      "topic": "Writing and Handwriting Education",
       "counts": [
-        19,
+        7,
+        13,
         8,
-        11,
-        12,
-        21,
-        16,
-        18
+        8,
+        19,
+        10,
+        8
       ],
       "shares": [
-        0.19,
-        0.079,
-        0.11,
-        0.111,
-        0.178,
-        0.119,
-        0.124
+        0.073,
+        0.136,
+        0.081,
+        0.076,
+        0.161,
+        0.075,
+        0.056
       ],
-      "slope": -0.0018,
-      "recent_share": 0.121,
-      "delta": -0.013,
+      "slope": -0.0033,
+      "recent_share": 0.066,
+      "delta": -0.039,
       "trend": "stable"
     },
     {
@@ -2041,223 +1966,23 @@
         14,
         23,
         11,
-        34,
-        25,
-        15,
-        24
-      ],
-      "shares": [
-        0.14,
-        0.228,
-        0.11,
-        0.315,
-        0.211,
-        0.111,
-        0.165
-      ],
-      "slope": -0.0021,
-      "recent_share": 0.138,
-      "delta": -0.046,
-      "trend": "stable"
-    },
-    {
-      "topic": "Engineering Education and Curriculum Development",
-      "counts": [
-        63,
-        67,
-        72,
-        78,
-        59,
-        113,
-        82
-      ],
-      "shares": [
-        0.631,
-        0.664,
-        0.721,
-        0.723,
-        0.499,
-        0.839,
-        0.565
-      ],
-      "slope": -0.0025,
-      "recent_share": 0.702,
-      "delta": 0.054,
-      "trend": "stable"
-    },
-    {
-      "topic": "Digital Games and Media",
-      "counts": [
-        52,
-        48,
-        66,
-        65,
-        61,
-        78,
-        69
-      ],
-      "shares": [
-        0.521,
-        0.476,
-        0.661,
-        0.602,
-        0.516,
-        0.579,
-        0.476
-      ],
-      "slope": -0.0026,
-      "recent_share": 0.527,
-      "delta": 0.029,
-      "trend": "stable"
-    },
-    {
-      "topic": "Motivation and Self-Concept in Sports",
-      "counts": [
-        17,
-        20,
-        12,
-        16,
-        17,
-        23,
-        22
-      ],
-      "shares": [
-        0.17,
-        0.198,
-        0.12,
-        0.148,
-        0.144,
-        0.171,
-        0.152
-      ],
-      "slope": -0.003,
-      "recent_share": 0.162,
-      "delta": -0.022,
-      "trend": "stable"
-    },
-    {
-      "topic": "Music Technology and Sound Studies",
-      "counts": [
-        29,
-        22,
-        31,
-        19,
-        27,
-        28,
-        42
-      ],
-      "shares": [
-        0.291,
-        0.218,
-        0.31,
-        0.176,
-        0.228,
-        0.208,
-        0.29
-      ],
-      "slope": -0.0038,
-      "recent_share": 0.249,
-      "delta": -0.006,
-      "trend": "stable"
-    },
-    {
-      "topic": "Speech and Audio Processing",
-      "counts": [
-        14,
-        13,
-        13,
-        0,
-        15,
-        12,
-        18
-      ],
-      "shares": [
-        0.14,
-        0.129,
-        0.13,
-        0.0,
-        0.127,
-        0.089,
-        0.124
-      ],
-      "slope": -0.0047,
-      "recent_share": 0.106,
-      "delta": -0.028,
-      "trend": "stable"
-    },
-    {
-      "topic": "Parental Involvement in Education",
-      "counts": [
-        23,
-        12,
-        13,
-        21,
-        18,
-        21,
-        22
-      ],
-      "shares": [
-        0.23,
-        0.119,
-        0.13,
-        0.195,
-        0.152,
-        0.156,
-        0.152
-      ],
-      "slope": -0.0049,
-      "recent_share": 0.154,
-      "delta": -0.02,
-      "trend": "stable"
-    },
-    {
-      "topic": "Team Dynamics and Performance",
-      "counts": [
-        17,
-        11,
-        8,
-        23,
-        22,
-        10,
-        15
-      ],
-      "shares": [
-        0.17,
-        0.109,
-        0.08,
-        0.213,
-        0.186,
-        0.074,
-        0.103
-      ],
-      "slope": -0.0059,
-      "recent_share": 0.088,
-      "delta": -0.051,
-      "trend": "stable"
-    },
-    {
-      "topic": "Early Childhood Education and Development",
-      "counts": [
-        45,
-        25,
-        24,
         35,
-        33,
-        52,
-        42
+        25,
+        14,
+        23
       ],
       "shares": [
-        0.451,
-        0.248,
-        0.24,
-        0.324,
-        0.279,
-        0.386,
-        0.29
+        0.147,
+        0.241,
+        0.112,
+        0.335,
+        0.212,
+        0.105,
+        0.162
       ],
-      "slope": -0.006,
-      "recent_share": 0.338,
-      "delta": -0.012,
+      "slope": -0.0045,
+      "recent_share": 0.134,
+      "delta": -0.06,
       "trend": "stable"
     },
     {
@@ -2269,94 +1994,244 @@
         0,
         19,
         4,
-        12
+        13
       ],
       "shares": [
-        0.12,
-        0.109,
-        0.06,
+        0.126,
+        0.115,
+        0.061,
         0.0,
         0.161,
         0.03,
-        0.083
+        0.091
       ],
-      "slope": -0.006,
-      "recent_share": 0.057,
-      "delta": -0.058,
+      "slope": -0.0062,
+      "recent_share": 0.06,
+      "delta": -0.06,
       "trend": "stable"
     },
     {
-      "topic": "Literacy, Media, and Education",
+      "topic": "Digital Communication and Language",
       "counts": [
-        21,
+        13,
+        4,
+        9,
+        17,
         16,
-        22,
-        18,
-        15,
-        21,
-        26
+        11,
+        5
       ],
       "shares": [
-        0.21,
-        0.159,
-        0.22,
-        0.167,
-        0.127,
-        0.156,
-        0.179
+        0.136,
+        0.042,
+        0.092,
+        0.163,
+        0.136,
+        0.083,
+        0.035
       ],
-      "slope": -0.0069,
-      "recent_share": 0.167,
-      "delta": -0.017,
+      "slope": -0.0063,
+      "recent_share": 0.059,
+      "delta": -0.03,
+      "trend": "stable"
+    },
+    {
+      "topic": "Child Development and Digital Technology",
+      "counts": [
+        32,
+        42,
+        46,
+        57,
+        45,
+        49,
+        50
+      ],
+      "shares": [
+        0.335,
+        0.44,
+        0.469,
+        0.545,
+        0.382,
+        0.369,
+        0.351
+      ],
+      "slope": -0.0065,
+      "recent_share": 0.36,
+      "delta": -0.028,
       "trend": "stable"
     },
     {
       "topic": "Gender and Technology in Education",
       "counts": [
-        32,
+        29,
+        25,
+        30,
+        34,
         27,
-        33,
-        38,
-        27,
-        35,
-        43
+        31,
+        41
       ],
       "shares": [
-        0.321,
-        0.268,
-        0.33,
-        0.352,
-        0.228,
-        0.26,
-        0.296
+        0.304,
+        0.262,
+        0.306,
+        0.325,
+        0.229,
+        0.233,
+        0.288
       ],
-      "slope": -0.0069,
-      "recent_share": 0.278,
-      "delta": -0.016,
+      "slope": -0.0065,
+      "recent_share": 0.261,
+      "delta": -0.023,
       "trend": "stable"
     },
     {
-      "topic": "Educational Environments and Student Outcomes",
+      "topic": "Motivation and Self-Concept in Sports",
       "counts": [
-        15,
-        13,
-        8,
-        14,
+        19,
+        21,
         12,
+        16,
         15,
-        12
+        25,
+        22
       ],
       "shares": [
-        0.15,
-        0.129,
-        0.08,
-        0.13,
-        0.101,
-        0.111,
-        0.083
+        0.199,
+        0.22,
+        0.122,
+        0.153,
+        0.127,
+        0.188,
+        0.155
       ],
-      "slope": -0.0077,
-      "recent_share": 0.097,
+      "slope": -0.0068,
+      "recent_share": 0.171,
+      "delta": -0.038,
+      "trend": "stable"
+    },
+    {
+      "topic": "Parental Involvement in Education",
+      "counts": [
+        21,
+        13,
+        13,
+        21,
+        18,
+        21,
+        19
+      ],
+      "shares": [
+        0.22,
+        0.136,
+        0.132,
+        0.201,
+        0.153,
+        0.158,
+        0.134
+      ],
+      "slope": -0.0069,
+      "recent_share": 0.146,
+      "delta": -0.032,
+      "trend": "stable"
+    },
+    {
+      "topic": "Literacy, Media, and Education",
+      "counts": [
+        20,
+        16,
+        22,
+        19,
+        15,
+        25,
+        23
+      ],
+      "shares": [
+        0.209,
+        0.168,
+        0.224,
+        0.182,
+        0.127,
+        0.188,
+        0.162
+      ],
+      "slope": -0.0071,
+      "recent_share": 0.175,
+      "delta": -0.014,
+      "trend": "stable"
+    },
+    {
+      "topic": "Health Literacy and Information Accessibility",
+      "counts": [
+        13,
+        8,
+        7,
+        8,
+        4,
+        5,
+        15
+      ],
+      "shares": [
+        0.136,
+        0.084,
+        0.071,
+        0.076,
+        0.034,
+        0.038,
+        0.105
+      ],
+      "slope": -0.0079,
+      "recent_share": 0.071,
+      "delta": -0.039,
+      "trend": "stable"
+    },
+    {
+      "topic": "Speech and Audio Processing",
+      "counts": [
+        14,
+        13,
+        13,
+        0,
+        15,
+        12,
+        15
+      ],
+      "shares": [
+        0.147,
+        0.136,
+        0.132,
+        0.0,
+        0.127,
+        0.09,
+        0.105
+      ],
+      "slope": -0.008,
+      "recent_share": 0.098,
+      "delta": -0.044,
+      "trend": "stable"
+    },
+    {
+      "topic": "Psychometric Methodologies and Testing",
+      "counts": [
+        9,
+        13,
+        11,
+        6,
+        7,
+        6,
+        14
+      ],
+      "shares": [
+        0.094,
+        0.136,
+        0.112,
+        0.057,
+        0.059,
+        0.045,
+        0.098
+      ],
+      "slope": -0.008,
+      "recent_share": 0.072,
       "delta": -0.043,
       "trend": "stable"
     },
@@ -2364,357 +2239,357 @@
       "topic": "EEG and Brain-Computer Interfaces",
       "counts": [
         18,
-        25,
+        23,
         6,
         10,
-        26,
-        15,
-        21
+        25,
+        13,
+        22
       ],
       "shares": [
-        0.18,
-        0.248,
-        0.06,
-        0.093,
-        0.22,
-        0.111,
-        0.145
+        0.188,
+        0.241,
+        0.061,
+        0.096,
+        0.212,
+        0.098,
+        0.155
       ],
-      "slope": -0.0078,
-      "recent_share": 0.128,
-      "delta": -0.086,
+      "slope": -0.0084,
+      "recent_share": 0.127,
+      "delta": -0.088,
       "trend": "stable"
     },
     {
-      "topic": "Experimental Learning in Engineering",
+      "topic": "Decision-Making and Behavioral Economics",
       "counts": [
-        24,
-        34,
-        43,
-        43,
-        45,
-        48,
-        24
+        15,
+        12,
+        12,
+        18,
+        19,
+        11,
+        13
       ],
       "shares": [
-        0.241,
-        0.337,
-        0.43,
-        0.399,
-        0.38,
-        0.356,
-        0.165
+        0.157,
+        0.126,
+        0.122,
+        0.172,
+        0.161,
+        0.083,
+        0.091
       ],
-      "slope": -0.0086,
-      "recent_share": 0.261,
-      "delta": -0.029,
+      "slope": -0.0087,
+      "recent_share": 0.087,
+      "delta": -0.055,
+      "trend": "stable"
+    },
+    {
+      "topic": "Engineering Education and Curriculum Development",
+      "counts": [
+        63,
+        68,
+        72,
+        77,
+        59,
+        112,
+        81
+      ],
+      "shares": [
+        0.66,
+        0.713,
+        0.733,
+        0.736,
+        0.501,
+        0.843,
+        0.569
+      ],
+      "slope": -0.0088,
+      "recent_share": 0.706,
+      "delta": 0.019,
+      "trend": "stable"
+    },
+    {
+      "topic": "Educational Environments and Student Outcomes",
+      "counts": [
+        17,
+        12,
+        8,
+        14,
+        13,
+        17,
+        12
+      ],
+      "shares": [
+        0.178,
+        0.126,
+        0.081,
+        0.134,
+        0.11,
+        0.128,
+        0.084
+      ],
+      "slope": -0.0089,
+      "recent_share": 0.106,
+      "delta": -0.046,
+      "trend": "stable"
+    },
+    {
+      "topic": "Museums and Cultural Heritage",
+      "counts": [
+        22,
+        25,
+        17,
+        20,
+        24,
+        26,
+        25
+      ],
+      "shares": [
+        0.23,
+        0.262,
+        0.173,
+        0.191,
+        0.204,
+        0.196,
+        0.176
+      ],
+      "slope": -0.0094,
+      "recent_share": 0.186,
+      "delta": -0.06,
       "trend": "stable"
     },
     {
       "topic": "Educator Training and Historical Pedagogy",
       "counts": [
         9,
-        16,
-        14,
-        8,
-        7,
-        8,
-        15
-      ],
-      "shares": [
-        0.09,
-        0.159,
-        0.14,
-        0.074,
-        0.059,
-        0.059,
-        0.103
-      ],
-      "slope": -0.0086,
-      "recent_share": 0.081,
-      "delta": -0.044,
-      "trend": "stable"
-    },
-    {
-      "topic": "Architecture and Computational Design",
-      "counts": [
-        17,
-        6,
-        20,
-        7,
-        24,
-        16,
-        7
-      ],
-      "shares": [
-        0.17,
-        0.059,
-        0.2,
-        0.065,
-        0.203,
-        0.119,
-        0.048
-      ],
-      "slope": -0.0087,
-      "recent_share": 0.083,
-      "delta": -0.031,
-      "trend": "stable"
-    },
-    {
-      "topic": "Psychometric Methodologies and Testing",
-      "counts": [
-        10,
         13,
-        11,
-        5,
+        15,
+        8,
         7,
-        5,
-        14
-      ],
-      "shares": [
-        0.1,
-        0.129,
-        0.11,
-        0.046,
-        0.059,
-        0.037,
-        0.097
-      ],
-      "slope": -0.0087,
-      "recent_share": 0.067,
-      "delta": -0.048,
-      "trend": "stable"
-    },
-    {
-      "topic": "Museums and Cultural Heritage",
-      "counts": [
-        21,
-        26,
-        17,
-        19,
-        24,
-        25,
-        24
-      ],
-      "shares": [
-        0.21,
-        0.258,
-        0.17,
-        0.176,
-        0.203,
-        0.186,
-        0.165
-      ],
-      "slope": -0.0088,
-      "recent_share": 0.175,
-      "delta": -0.058,
-      "trend": "stable"
-    },
-    {
-      "topic": "Language Development and Disorders",
-      "counts": [
-        12,
-        20,
-        18,
-        16,
-        12,
-        20,
+        7,
         13
       ],
       "shares": [
-        0.12,
-        0.198,
-        0.18,
-        0.148,
-        0.101,
-        0.149,
-        0.09
+        0.094,
+        0.136,
+        0.153,
+        0.076,
+        0.059,
+        0.053,
+        0.091
       ],
-      "slope": -0.0095,
-      "recent_share": 0.119,
-      "delta": -0.04,
+      "slope": -0.0096,
+      "recent_share": 0.072,
+      "delta": -0.043,
+      "trend": "stable"
+    },
+    {
+      "topic": "Mathematics Education and Pedagogy",
+      "counts": [
+        16,
+        12,
+        12,
+        10,
+        13,
+        17,
+        11
+      ],
+      "shares": [
+        0.168,
+        0.126,
+        0.122,
+        0.096,
+        0.11,
+        0.128,
+        0.077
+      ],
+      "slope": -0.01,
+      "recent_share": 0.103,
+      "delta": -0.045,
+      "trend": "stable"
+    },
+    {
+      "topic": "Experimental Learning in Engineering",
+      "counts": [
+        24,
+        33,
+        39,
+        42,
+        46,
+        47,
+        21
+      ],
+      "shares": [
+        0.251,
+        0.346,
+        0.397,
+        0.401,
+        0.39,
+        0.354,
+        0.148
+      ],
+      "slope": -0.0107,
+      "recent_share": 0.251,
+      "delta": -0.047,
+      "trend": "stable"
+    },
+    {
+      "topic": "Higher Education and Employability",
+      "counts": [
+        22,
+        21,
+        9,
+        19,
+        16,
+        25,
+        19
+      ],
+      "shares": [
+        0.23,
+        0.22,
+        0.092,
+        0.182,
+        0.136,
+        0.188,
+        0.134
+      ],
+      "slope": -0.011,
+      "recent_share": 0.161,
+      "delta": -0.064,
+      "trend": "stable"
+    },
+    {
+      "topic": "Music Technology and Sound Studies",
+      "counts": [
+        27,
+        23,
+        31,
+        18,
+        25,
+        28,
+        33
+      ],
+      "shares": [
+        0.283,
+        0.241,
+        0.316,
+        0.172,
+        0.212,
+        0.211,
+        0.232
+      ],
+      "slope": -0.0113,
+      "recent_share": 0.222,
+      "delta": -0.041,
       "trend": "stable"
     },
     {
       "topic": "Advanced Optical Imaging Technologies",
       "counts": [
         30,
-        20,
-        10,
-        29,
-        27,
-        28,
-        23
-      ],
-      "shares": [
-        0.301,
-        0.198,
-        0.1,
-        0.269,
-        0.228,
-        0.208,
-        0.159
-      ],
-      "slope": -0.0099,
-      "recent_share": 0.183,
-      "delta": -0.066,
-      "trend": "stable"
-    },
-    {
-      "topic": "Computer Graphics and Visualization Techniques",
-      "counts": [
-        37,
+        18,
+        9,
         28,
         25,
-        23,
-        55,
-        33,
-        33
+        24,
+        24
       ],
       "shares": [
-        0.371,
-        0.278,
-        0.25,
-        0.213,
-        0.465,
-        0.245,
-        0.228
+        0.314,
+        0.189,
+        0.092,
+        0.268,
+        0.212,
+        0.181,
+        0.169
       ],
-      "slope": -0.01,
-      "recent_share": 0.236,
-      "delta": -0.088,
+      "slope": -0.0118,
+      "recent_share": 0.175,
+      "delta": -0.077,
       "trend": "stable"
     },
     {
-      "topic": "Mathematics Education and Pedagogy",
+      "topic": "Early Childhood Education and Development",
       "counts": [
-        17,
-        13,
-        11,
-        7,
-        13,
-        17,
-        11
+        44,
+        29,
+        24,
+        31,
+        35,
+        52,
+        39
       ],
       "shares": [
-        0.17,
-        0.129,
-        0.11,
-        0.065,
-        0.11,
-        0.126,
-        0.076
+        0.461,
+        0.304,
+        0.244,
+        0.296,
+        0.297,
+        0.391,
+        0.274
       ],
-      "slope": -0.0103,
-      "recent_share": 0.101,
-      "delta": -0.049,
-      "trend": "stable"
-    },
-    {
-      "topic": "Educational Games and Gamification",
-      "counts": [
-        230,
-        233,
-        221,
-        263,
-        275,
-        306,
-        318
-      ],
-      "shares": [
-        2.305,
-        2.31,
-        2.212,
-        2.438,
-        2.325,
-        2.272,
-        2.192
-      ],
-      "slope": -0.0108,
-      "recent_share": 2.232,
-      "delta": -0.075,
+      "slope": -0.0119,
+      "recent_share": 0.333,
+      "delta": -0.05,
       "trend": "stable"
     },
     {
       "topic": "Statistics Education and Methodologies",
       "counts": [
-        27,
-        18,
-        21,
-        31,
-        30,
+        23,
+        14,
+        19,
         29,
-        18
+        30,
+        21,
+        14
       ],
       "shares": [
-        0.271,
-        0.178,
-        0.21,
-        0.287,
+        0.241,
+        0.147,
+        0.194,
+        0.277,
         0.254,
-        0.215,
-        0.124
+        0.158,
+        0.098
       ],
-      "slope": -0.0115,
-      "recent_share": 0.169,
-      "delta": -0.055,
+      "slope": -0.0124,
+      "recent_share": 0.128,
+      "delta": -0.066,
       "trend": "stable"
     },
     {
-      "topic": "Educational Innovations and Challenges",
+      "topic": "Neurobiology of Language and Bilingualism",
       "counts": [
-        9,
+        18,
+        13,
+        10,
         10,
         11,
         12,
-        11,
-        10,
-        0
+        14
       ],
       "shares": [
-        0.09,
-        0.099,
-        0.11,
-        0.111,
+        0.188,
+        0.136,
+        0.102,
+        0.096,
         0.093,
-        0.074,
-        0.0
-      ],
-      "slope": -0.012,
-      "recent_share": 0.037,
-      "delta": -0.058,
-      "trend": "stable"
-    },
-    {
-      "topic": "Higher Education and Employability",
-      "counts": [
-        23,
-        23,
-        9,
-        19,
-        16,
-        25,
-        17
-      ],
-      "shares": [
-        0.23,
-        0.228,
         0.09,
-        0.176,
-        0.135,
-        0.186,
-        0.117
+        0.098
       ],
-      "slope": -0.0135,
-      "recent_share": 0.151,
-      "delta": -0.078,
+      "slope": -0.0132,
+      "recent_share": 0.094,
+      "delta": -0.068,
       "trend": "stable"
     },
     {
       "topic": "Educational Assessment and Improvement",
       "counts": [
         10,
-        16,
+        15,
         4,
         13,
         5,
@@ -2722,42 +2597,17 @@
         6
       ],
       "shares": [
-        0.1,
-        0.159,
-        0.04,
-        0.12,
+        0.105,
+        0.157,
+        0.041,
+        0.124,
         0.042,
-        0.052,
-        0.041
-      ],
-      "slope": -0.0139,
-      "recent_share": 0.046,
-      "delta": -0.083,
-      "trend": "stable"
-    },
-    {
-      "topic": "Neurobiology of Language and Bilingualism",
-      "counts": [
-        19,
-        15,
-        10,
-        10,
-        10,
-        12,
-        15
-      ],
-      "shares": [
-        0.19,
-        0.149,
-        0.1,
-        0.093,
-        0.085,
-        0.089,
-        0.103
+        0.053,
+        0.042
       ],
       "slope": -0.0141,
-      "recent_share": 0.096,
-      "delta": -0.073,
+      "recent_share": 0.048,
+      "delta": -0.084,
       "trend": "stable"
     },
     {
@@ -2768,353 +2618,453 @@
         32,
         42,
         38,
-        33,
-        23
+        32,
+        28
       ],
       "shares": [
-        0.321,
-        0.218,
-        0.32,
-        0.389,
-        0.321,
-        0.245,
-        0.159
+        0.335,
+        0.231,
+        0.326,
+        0.401,
+        0.322,
+        0.241,
+        0.197
       ],
-      "slope": -0.0154,
-      "recent_share": 0.202,
-      "delta": -0.068,
+      "slope": -0.0142,
+      "recent_share": 0.219,
+      "delta": -0.064,
       "trend": "stable"
     },
     {
-      "topic": "Teleoperation and Haptic Systems",
+      "topic": "Digital Transformation of Higher Education",
       "counts": [
-        59,
-        40,
-        51,
-        44,
-        52,
-        55,
-        67
-      ],
-      "shares": [
-        0.591,
-        0.397,
-        0.511,
-        0.408,
-        0.44,
-        0.408,
-        0.462
-      ],
-      "slope": -0.0156,
-      "recent_share": 0.435,
-      "delta": -0.059,
-      "trend": "stable"
-    },
-    {
-      "topic": "Reflective Practices in Education",
-      "counts": [
-        37,
-        24,
-        25,
-        24,
-        21,
-        26,
-        40
-      ],
-      "shares": [
-        0.371,
-        0.238,
-        0.25,
-        0.222,
-        0.178,
-        0.193,
-        0.276
-      ],
-      "slope": -0.016,
-      "recent_share": 0.235,
-      "delta": -0.07,
-      "trend": "stable"
-    },
-    {
-      "topic": "Tactile and Sensory Interactions",
-      "counts": [
-        102,
-        117,
-        65,
-        64,
-        106,
-        118,
-        142
-      ],
-      "shares": [
-        1.022,
-        1.16,
-        0.651,
-        0.593,
-        0.896,
-        0.876,
-        0.979
-      ],
-      "slope": -0.0161,
-      "recent_share": 0.927,
-      "delta": -0.163,
-      "trend": "stable"
-    },
-    {
-      "topic": "Decision-Making and Behavioral Economics",
-      "counts": [
-        19,
-        21,
+        9,
+        13,
         11,
-        18,
-        21,
-        11,
-        14
+        12,
+        12,
+        10,
+        0
       ],
       "shares": [
-        0.19,
-        0.208,
-        0.11,
-        0.167,
-        0.178,
-        0.082,
-        0.097
+        0.094,
+        0.136,
+        0.112,
+        0.115,
+        0.102,
+        0.075,
+        0.0
       ],
-      "slope": -0.0165,
-      "recent_share": 0.089,
-      "delta": -0.11,
-      "trend": "stable"
-    },
-    {
-      "topic": "Educational Strategies and Epistemologies",
-      "counts": [
-        28,
-        39,
-        24,
-        27,
-        16,
-        34,
-        35
-      ],
-      "shares": [
-        0.281,
-        0.387,
-        0.24,
-        0.25,
-        0.135,
-        0.252,
-        0.241
-      ],
-      "slope": -0.0177,
-      "recent_share": 0.246,
-      "delta": -0.088,
+      "slope": -0.0148,
+      "recent_share": 0.037,
+      "delta": -0.078,
       "trend": "stable"
     },
     {
       "topic": "Social Media and Politics",
       "counts": [
-        19,
+        20,
         11,
         8,
         8,
         11,
         11,
-        5
+        11
       ],
       "shares": [
-        0.19,
-        0.109,
-        0.08,
-        0.074,
+        0.209,
+        0.115,
+        0.081,
+        0.076,
         0.093,
-        0.082,
-        0.034
+        0.083,
+        0.077
       ],
-      "slope": -0.0182,
-      "recent_share": 0.058,
+      "slope": -0.016,
+      "recent_share": 0.08,
+      "delta": -0.082,
+      "trend": "stable"
+    },
+    {
+      "topic": "Computer Graphics and Visualization Techniques",
+      "counts": [
+        34,
+        27,
+        26,
+        21,
+        50,
+        31,
+        26
+      ],
+      "shares": [
+        0.356,
+        0.283,
+        0.265,
+        0.201,
+        0.424,
+        0.233,
+        0.183
+      ],
+      "slope": -0.0164,
+      "recent_share": 0.208,
+      "delta": -0.111,
+      "trend": "stable"
+    },
+    {
+      "topic": "Innovations in Educational Methods",
+      "counts": [
+        11,
+        12,
+        14,
+        7,
+        6,
+        0,
+        10
+      ],
+      "shares": [
+        0.115,
+        0.126,
+        0.143,
+        0.067,
+        0.051,
+        0.0,
+        0.07
+      ],
+      "slope": -0.0171,
+      "recent_share": 0.035,
+      "delta": -0.085,
+      "trend": "stable"
+    },
+    {
+      "topic": "Educational Strategies and Epistemologies",
+      "counts": [
+        27,
+        39,
+        24,
+        29,
+        15,
+        35,
+        35
+      ],
+      "shares": [
+        0.283,
+        0.409,
+        0.244,
+        0.277,
+        0.127,
+        0.263,
+        0.246
+      ],
+      "slope": -0.0186,
+      "recent_share": 0.255,
       "delta": -0.091,
       "trend": "stable"
+    },
+    {
+      "topic": "Educational Games and Gamification",
+      "counts": [
+        221,
+        230,
+        218,
+        260,
+        276,
+        304,
+        310
+      ],
+      "shares": [
+        2.314,
+        2.41,
+        2.22,
+        2.485,
+        2.341,
+        2.288,
+        2.178
+      ],
+      "slope": -0.019,
+      "recent_share": 2.233,
+      "delta": -0.129,
+      "trend": "stable"
+    },
+    {
+      "topic": "Reflective Practices in Education",
+      "counts": [
+        36,
+        24,
+        24,
+        24,
+        21,
+        24,
+        38
+      ],
+      "shares": [
+        0.377,
+        0.252,
+        0.244,
+        0.229,
+        0.178,
+        0.181,
+        0.267
+      ],
+      "slope": -0.0192,
+      "recent_share": 0.224,
+      "delta": -0.09,
+      "trend": "stable"
+    },
+    {
+      "topic": "Tactile and Sensory Interactions",
+      "counts": [
+        96,
+        118,
+        65,
+        63,
+        108,
+        120,
+        136
+      ],
+      "shares": [
+        1.005,
+        1.237,
+        0.662,
+        0.602,
+        0.916,
+        0.903,
+        0.956
+      ],
+      "slope": -0.02,
+      "recent_share": 0.929,
+      "delta": -0.192,
+      "trend": "declining"
+    },
+    {
+      "topic": "ICT in Developing Communities",
+      "counts": [
+        20,
+        24,
+        20,
+        11,
+        5,
+        27,
+        15
+      ],
+      "shares": [
+        0.209,
+        0.252,
+        0.204,
+        0.105,
+        0.042,
+        0.203,
+        0.105
+      ],
+      "slope": -0.0204,
+      "recent_share": 0.154,
+      "delta": -0.076,
+      "trend": "declining"
+    },
+    {
+      "topic": "Higher Education Research Studies",
+      "counts": [
+        51,
+        43,
+        50,
+        28,
+        59,
+        57,
+        51
+      ],
+      "shares": [
+        0.534,
+        0.451,
+        0.509,
+        0.268,
+        0.501,
+        0.429,
+        0.358
+      ],
+      "slope": -0.0207,
+      "recent_share": 0.393,
+      "delta": -0.099,
+      "trend": "declining"
+    },
+    {
+      "topic": "Categorization, perception, and language",
+      "counts": [
+        23,
+        17,
+        17,
+        11,
+        22,
+        15,
+        12
+      ],
+      "shares": [
+        0.241,
+        0.178,
+        0.173,
+        0.105,
+        0.187,
+        0.113,
+        0.084
+      ],
+      "slope": -0.021,
+      "recent_share": 0.099,
+      "delta": -0.111,
+      "trend": "declining"
+    },
+    {
+      "topic": "Teleoperation and Haptic Systems",
+      "counts": [
+        61,
+        38,
+        51,
+        44,
+        52,
+        55,
+        64
+      ],
+      "shares": [
+        0.639,
+        0.398,
+        0.519,
+        0.421,
+        0.441,
+        0.414,
+        0.45
+      ],
+      "slope": -0.0219,
+      "recent_share": 0.432,
+      "delta": -0.086,
+      "trend": "declining"
+    },
+    {
+      "topic": "Innovative Teaching and Learning Methods",
+      "counts": [
+        190,
+        127,
+        118,
+        136,
+        175,
+        177,
+        237
+      ],
+      "shares": [
+        1.99,
+        1.331,
+        1.202,
+        1.3,
+        1.485,
+        1.332,
+        1.665
+      ],
+      "slope": -0.0246,
+      "recent_share": 1.498,
+      "delta": -0.162,
+      "trend": "declining"
     },
     {
       "topic": "Impact of Technology on Adolescents",
       "counts": [
         88,
-        84,
-        73,
-        95,
+        81,
+        72,
+        96,
         107,
-        103,
-        100
+        102,
+        96
       ],
       "shares": [
-        0.882,
-        0.833,
-        0.731,
-        0.881,
-        0.905,
-        0.765,
-        0.689
+        0.921,
+        0.849,
+        0.733,
+        0.918,
+        0.908,
+        0.768,
+        0.675
       ],
-      "slope": -0.0193,
-      "recent_share": 0.727,
-      "delta": -0.13,
-      "trend": "stable"
+      "slope": -0.0259,
+      "recent_share": 0.722,
+      "delta": -0.163,
+      "trend": "declining"
     },
     {
-      "topic": "Higher Education Research Studies",
+      "topic": "Data Visualization and Analytics",
       "counts": [
-        54,
-        42,
-        54,
-        31,
-        59,
-        58,
-        52
+        119,
+        144,
+        137,
+        159,
+        194,
+        145,
+        170
       ],
       "shares": [
-        0.541,
-        0.416,
-        0.541,
-        0.287,
-        0.499,
-        0.431,
-        0.359
+        1.246,
+        1.509,
+        1.395,
+        1.52,
+        1.646,
+        1.092,
+        1.195
       ],
-      "slope": -0.0199,
-      "recent_share": 0.395,
-      "delta": -0.084,
-      "trend": "stable"
-    },
-    {
-      "topic": "Innovative Teaching and Learning Methods",
-      "counts": [
-        191,
-        127,
-        117,
-        131,
-        173,
-        178,
-        230
-      ],
-      "shares": [
-        1.914,
-        1.259,
-        1.171,
-        1.214,
-        1.463,
-        1.322,
-        1.586
-      ],
-      "slope": -0.0202,
-      "recent_share": 1.454,
-      "delta": -0.132,
+      "slope": -0.0263,
+      "recent_share": 1.143,
+      "delta": -0.234,
       "trend": "declining"
     },
     {
       "topic": "Educational Technology and E-Learning",
       "counts": [
         21,
-        17,
         16,
         15,
+        9,
         7,
-        14,
-        12
-      ],
-      "shares": [
-        0.21,
-        0.169,
-        0.16,
-        0.139,
-        0.059,
-        0.104,
-        0.083
-      ],
-      "slope": -0.0219,
-      "recent_share": 0.093,
-      "delta": -0.096,
-      "trend": "declining"
-    },
-    {
-      "topic": "ICT in Developing Communities",
-      "counts": [
-        22,
-        25,
-        20,
-        12,
-        5,
-        27,
-        12
+        9,
+        10
       ],
       "shares": [
         0.22,
-        0.248,
-        0.2,
-        0.111,
-        0.042,
-        0.2,
-        0.083
+        0.168,
+        0.153,
+        0.086,
+        0.059,
+        0.068,
+        0.07
       ],
-      "slope": -0.0237,
-      "recent_share": 0.142,
-      "delta": -0.092,
+      "slope": -0.0266,
+      "recent_share": 0.069,
+      "delta": -0.125,
       "trend": "declining"
     },
     {
-      "topic": "Bullying, Victimization, and Aggression",
+      "topic": "Gaze Tracking and Assistive Technology",
       "counts": [
-        31,
-        22,
-        19,
-        38,
-        23,
-        16,
-        18
+        71,
+        66,
+        56,
+        60,
+        77,
+        78,
+        74
       ],
       "shares": [
-        0.311,
-        0.218,
-        0.19,
-        0.352,
-        0.194,
-        0.119,
-        0.124
+        0.743,
+        0.692,
+        0.57,
+        0.574,
+        0.653,
+        0.587,
+        0.52
       ],
-      "slope": -0.027,
-      "recent_share": 0.121,
-      "delta": -0.143,
-      "trend": "declining"
-    },
-    {
-      "topic": "Categorization, perception, and language",
-      "counts": [
-        27,
-        23,
-        17,
-        11,
-        22,
-        15,
-        12
-      ],
-      "shares": [
-        0.271,
-        0.228,
-        0.17,
-        0.102,
-        0.186,
-        0.111,
-        0.083
-      ],
-      "slope": -0.0279,
-      "recent_share": 0.097,
-      "delta": -0.152,
+      "slope": -0.0284,
+      "recent_share": 0.553,
+      "delta": -0.164,
       "trend": "declining"
     },
     {
       "topic": "Child and Animal Learning Development",
       "counts": [
         18,
-        24,
+        22,
         8,
         10,
         7,
@@ -3122,717 +3072,692 @@
         7
       ],
       "shares": [
-        0.18,
-        0.238,
-        0.08,
-        0.093,
+        0.188,
+        0.231,
+        0.081,
+        0.096,
         0.059,
         0.045,
-        0.048
+        0.049
       ],
-      "slope": -0.0287,
-      "recent_share": 0.046,
-      "delta": -0.162,
+      "slope": -0.029,
+      "recent_share": 0.047,
+      "delta": -0.163,
       "trend": "declining"
     },
     {
-      "topic": "Mobile Crowdsensing and Crowdsourcing",
+      "topic": "Bullying, Victimization, and Aggression",
       "counts": [
-        30,
+        31,
+        23,
         19,
-        26,
-        15,
-        19,
-        19,
-        14
+        36,
+        25,
+        16,
+        18
       ],
       "shares": [
-        0.301,
-        0.188,
-        0.26,
-        0.139,
-        0.161,
-        0.141,
-        0.097
+        0.325,
+        0.241,
+        0.194,
+        0.344,
+        0.212,
+        0.12,
+        0.126
       ],
-      "slope": -0.0288,
-      "recent_share": 0.119,
-      "delta": -0.126,
-      "trend": "declining"
-    },
-    {
-      "topic": "Data Visualization and Analytics",
-      "counts": [
-        117,
-        146,
-        139,
-        162,
-        192,
-        145,
-        154
-      ],
-      "shares": [
-        1.172,
-        1.447,
-        1.392,
-        1.502,
-        1.623,
-        1.077,
-        1.062
-      ],
-      "slope": -0.03,
-      "recent_share": 1.07,
-      "delta": -0.24,
-      "trend": "declining"
-    },
-    {
-      "topic": "Gaze Tracking and Assistive Technology",
-      "counts": [
-        71,
-        71,
-        56,
-        63,
-        77,
-        76,
-        71
-      ],
-      "shares": [
-        0.711,
-        0.704,
-        0.561,
-        0.584,
-        0.651,
-        0.564,
-        0.49
-      ],
-      "slope": -0.0305,
-      "recent_share": 0.527,
-      "delta": -0.181,
+      "slope": -0.0293,
+      "recent_share": 0.123,
+      "delta": -0.16,
       "trend": "declining"
     },
     {
       "topic": "Career Development and Diversity",
       "counts": [
-        112,
-        108,
-        142,
-        129,
+        107,
+        100,
         138,
-        142,
-        134
+        117,
+        133,
+        145,
+        126
       ],
       "shares": [
-        1.122,
-        1.071,
-        1.422,
-        1.196,
-        1.167,
-        1.054,
-        0.924
-      ],
-      "slope": -0.0315,
-      "recent_share": 0.989,
-      "delta": -0.107,
-      "trend": "declining"
-    },
-    {
-      "topic": "Innovative Education and Learning Practices",
-      "counts": [
-        24,
-        18,
-        21,
-        12,
-        5,
-        14,
-        7
-      ],
-      "shares": [
-        0.241,
-        0.178,
-        0.21,
-        0.111,
-        0.042,
-        0.104,
-        0.048
+        1.12,
+        1.048,
+        1.406,
+        1.118,
+        1.128,
+        1.092,
+        0.885
       ],
       "slope": -0.032,
-      "recent_share": 0.076,
-      "delta": -0.134,
+      "recent_share": 0.989,
+      "delta": -0.096,
       "trend": "declining"
     },
     {
       "topic": "Education and Technology Integration",
       "counts": [
-        39,
-        43,
+        38,
         41,
+        42,
         54,
-        50,
-        49,
-        18
+        52,
+        48,
+        19
       ],
       "shares": [
-        0.391,
-        0.426,
-        0.41,
-        0.501,
-        0.423,
-        0.364,
-        0.124
+        0.398,
+        0.43,
+        0.428,
+        0.516,
+        0.441,
+        0.361,
+        0.134
       ],
-      "slope": -0.0326,
-      "recent_share": 0.244,
-      "delta": -0.164,
+      "slope": -0.0328,
+      "recent_share": 0.247,
+      "delta": -0.167,
+      "trend": "declining"
+    },
+    {
+      "topic": "Innovative Education and Learning Practices",
+      "counts": [
+        25,
+        18,
+        21,
+        12,
+        6,
+        13,
+        10
+      ],
+      "shares": [
+        0.262,
+        0.189,
+        0.214,
+        0.115,
+        0.051,
+        0.098,
+        0.07
+      ],
+      "slope": -0.0329,
+      "recent_share": 0.084,
+      "delta": -0.142,
       "trend": "declining"
     },
     {
       "topic": "Personal Information Management and User Behavior",
       "counts": [
         40,
-        37,
-        19,
-        23,
         35,
+        21,
+        22,
+        36,
         32,
-        21
+        22
       ],
       "shares": [
-        0.401,
+        0.419,
         0.367,
-        0.19,
-        0.213,
-        0.296,
-        0.238,
-        0.145
+        0.214,
+        0.21,
+        0.305,
+        0.241,
+        0.155
       ],
-      "slope": -0.0329,
-      "recent_share": 0.192,
-      "delta": -0.193,
+      "slope": -0.034,
+      "recent_share": 0.198,
+      "delta": -0.195,
       "trend": "declining"
     },
     {
       "topic": "School Choice and Performance",
       "counts": [
-        45,
-        28,
-        22,
-        22,
+        43,
+        32,
+        19,
         24,
-        27,
-        27
+        25,
+        28,
+        26
       ],
       "shares": [
-        0.451,
-        0.278,
-        0.22,
-        0.204,
-        0.203,
-        0.2,
-        0.186
+        0.45,
+        0.335,
+        0.194,
+        0.229,
+        0.212,
+        0.211,
+        0.183
       ],
-      "slope": -0.0346,
-      "recent_share": 0.193,
-      "delta": -0.172,
-      "trend": "declining"
-    },
-    {
-      "topic": "Cognitive and developmental aspects of mathematical skills",
-      "counts": [
-        50,
-        56,
-        38,
-        26,
-        37,
-        45,
-        48
-      ],
-      "shares": [
-        0.501,
-        0.555,
-        0.38,
-        0.241,
-        0.313,
-        0.334,
-        0.331
-      ],
-      "slope": -0.0364,
-      "recent_share": 0.333,
+      "slope": -0.0368,
+      "recent_share": 0.197,
       "delta": -0.196,
       "trend": "declining"
     },
     {
       "topic": "Evaluation of Teaching Practices",
       "counts": [
-        30,
-        59,
-        31,
-        43,
+        26,
+        54,
+        29,
+        36,
         19,
-        19,
+        16,
         38
       ],
       "shares": [
-        0.301,
-        0.585,
-        0.31,
-        0.399,
+        0.272,
+        0.566,
+        0.295,
+        0.344,
         0.161,
-        0.141,
-        0.262
+        0.12,
+        0.267
       ],
-      "slope": -0.0412,
-      "recent_share": 0.202,
-      "delta": -0.241,
+      "slope": -0.0372,
+      "recent_share": 0.194,
+      "delta": -0.225,
       "trend": "declining"
     },
     {
-      "topic": "Education, Achievement, and Giftedness",
+      "topic": "Usability and User Interface Design",
       "counts": [
-        128,
         132,
-        142,
-        136,
-        142,
-        144,
-        160
+        99,
+        133,
+        112,
+        125,
+        137,
+        159
       ],
       "shares": [
-        1.283,
-        1.308,
-        1.422,
-        1.261,
-        1.201,
-        1.069,
-        1.103
+        1.382,
+        1.038,
+        1.355,
+        1.071,
+        1.06,
+        1.031,
+        1.117
       ],
-      "slope": -0.0442,
-      "recent_share": 1.086,
-      "delta": -0.21,
+      "slope": -0.0394,
+      "recent_share": 1.074,
+      "delta": -0.136,
+      "trend": "declining"
+    },
+    {
+      "topic": "Mobile Crowdsensing and Crowdsourcing",
+      "counts": [
+        35,
+        22,
+        27,
+        15,
+        19,
+        19,
+        13
+      ],
+      "shares": [
+        0.366,
+        0.231,
+        0.275,
+        0.143,
+        0.161,
+        0.143,
+        0.091
+      ],
+      "slope": -0.0398,
+      "recent_share": 0.117,
+      "delta": -0.181,
+      "trend": "declining"
+    },
+    {
+      "topic": "Cognitive and developmental aspects of mathematical skills",
+      "counts": [
+        51,
+        50,
+        41,
+        34,
+        34,
+        44,
+        46
+      ],
+      "shares": [
+        0.534,
+        0.524,
+        0.418,
+        0.325,
+        0.288,
+        0.331,
+        0.323
+      ],
+      "slope": -0.041,
+      "recent_share": 0.327,
+      "delta": -0.202,
       "trend": "declining"
     },
     {
       "topic": "Reading and Literacy Development",
       "counts": [
-        70,
-        71,
-        52,
-        78,
-        65,
-        60,
-        62
-      ],
-      "shares": [
-        0.701,
-        0.704,
-        0.521,
-        0.723,
-        0.55,
-        0.446,
-        0.427
-      ],
-      "slope": -0.0467,
-      "recent_share": 0.436,
-      "delta": -0.266,
-      "trend": "declining"
-    },
-    {
-      "topic": "Visual and Cognitive Learning Processes",
-      "counts": [
-        122,
-        128,
-        104,
-        115,
-        127,
-        133,
-        137
-      ],
-      "shares": [
-        1.223,
-        1.269,
-        1.041,
-        1.066,
-        1.074,
-        0.988,
-        0.945
-      ],
-      "slope": -0.0487,
-      "recent_share": 0.966,
-      "delta": -0.28,
-      "trend": "declining"
-    },
-    {
-      "topic": "Information Systems Education and Curriculum Development",
-      "counts": [
+        66,
+        63,
+        59,
+        82,
+        64,
         62,
-        60,
-        28,
-        53,
-        25,
-        55,
-        44
+        63
       ],
       "shares": [
-        0.621,
-        0.595,
-        0.28,
-        0.491,
-        0.211,
-        0.408,
-        0.303
+        0.691,
+        0.66,
+        0.601,
+        0.784,
+        0.543,
+        0.467,
+        0.443
       ],
-      "slope": -0.0499,
-      "recent_share": 0.355,
-      "delta": -0.253,
+      "slope": -0.0424,
+      "recent_share": 0.455,
+      "delta": -0.22,
       "trend": "declining"
     },
     {
       "topic": "Education during COVID-19 pandemic",
       "counts": [
         0,
-        46,
-        264,
-        141,
-        99,
+        45,
+        250,
+        140,
+        96,
         46,
         28
       ],
       "shares": [
         0.0,
-        0.456,
-        2.643,
-        1.307,
-        0.837,
-        0.342,
-        0.193
+        0.472,
+        2.546,
+        1.338,
+        0.814,
+        0.346,
+        0.197
       ],
-      "slope": -0.052,
-      "recent_share": 0.268,
-      "delta": 0.04,
+      "slope": -0.0498,
+      "recent_share": 0.271,
+      "delta": 0.035,
       "trend": "declining"
     },
     {
-      "topic": "Usability and User Interface Design",
+      "topic": "Information Systems Education and Curriculum Development",
       "counts": [
-        135,
-        103,
-        131,
-        116,
-        120,
-        138,
+        54,
+        55,
+        28,
+        43,
+        24,
+        49,
+        37
+      ],
+      "shares": [
+        0.565,
+        0.576,
+        0.285,
+        0.411,
+        0.204,
+        0.369,
+        0.26
+      ],
+      "slope": -0.0504,
+      "recent_share": 0.315,
+      "delta": -0.256,
+      "trend": "declining"
+    },
+    {
+      "topic": "Education, Achievement, and Giftedness",
+      "counts": [
+        124,
+        127,
+        141,
+        147,
+        144,
+        141,
+        151
+      ],
+      "shares": [
+        1.298,
+        1.331,
+        1.436,
+        1.405,
+        1.222,
+        1.061,
+        1.061
+      ],
+      "slope": -0.0523,
+      "recent_share": 1.061,
+      "delta": -0.254,
+      "trend": "declining"
+    },
+    {
+      "topic": "Visual and Cognitive Learning Processes",
+      "counts": [
+        114,
+        130,
+        109,
+        115,
+        124,
+        133,
         135
       ],
       "shares": [
-        1.353,
-        1.021,
-        1.311,
-        1.075,
-        1.015,
-        1.025,
-        0.931
+        1.194,
+        1.362,
+        1.11,
+        1.099,
+        1.052,
+        1.001,
+        0.949
       ],
-      "slope": -0.0555,
-      "recent_share": 0.978,
-      "delta": -0.209,
+      "slope": -0.0541,
+      "recent_share": 0.975,
+      "delta": -0.303,
       "trend": "declining"
     },
     {
       "topic": "Open Education and E-Learning",
       "counts": [
-        43,
+        41,
         46,
-        37,
-        22,
+        36,
+        21,
         25,
         15,
-        28
+        29
       ],
       "shares": [
-        0.431,
-        0.456,
-        0.37,
-        0.204,
-        0.211,
-        0.111,
-        0.193
+        0.429,
+        0.482,
+        0.367,
+        0.201,
+        0.212,
+        0.113,
+        0.204
       ],
-      "slope": -0.0558,
-      "recent_share": 0.152,
-      "delta": -0.291,
+      "slope": -0.056,
+      "recent_share": 0.159,
+      "delta": -0.297,
       "trend": "declining"
     },
     {
       "topic": "Mathematics Education and Teaching Techniques",
       "counts": [
         88,
-        92,
-        68,
-        89,
-        76,
         87,
-        75
+        69,
+        91,
+        77,
+        88,
+        76
       ],
       "shares": [
-        0.882,
+        0.921,
         0.912,
-        0.681,
-        0.825,
-        0.643,
-        0.646,
-        0.517
+        0.703,
+        0.87,
+        0.653,
+        0.662,
+        0.534
       ],
-      "slope": -0.0595,
-      "recent_share": 0.582,
-      "delta": -0.316,
+      "slope": -0.0611,
+      "recent_share": 0.598,
+      "delta": -0.319,
       "trend": "declining"
     },
     {
       "topic": "Educational Technology in Learning",
       "counts": [
-        56,
-        46,
-        35,
-        19,
-        32,
+        54,
+        45,
+        36,
+        18,
+        31,
         24,
-        21
+        19
       ],
       "shares": [
-        0.561,
-        0.456,
-        0.35,
-        0.176,
-        0.271,
-        0.178,
-        0.145
+        0.565,
+        0.472,
+        0.367,
+        0.172,
+        0.263,
+        0.181,
+        0.134
       ],
-      "slope": -0.0673,
-      "recent_share": 0.161,
-      "delta": -0.347,
+      "slope": -0.0707,
+      "recent_share": 0.158,
+      "delta": -0.361,
+      "trend": "declining"
+    },
+    {
+      "topic": "Teaching and Learning Programming",
+      "counts": [
+        598,
+        635,
+        644,
+        759,
+        673,
+        839,
+        865
+      ],
+      "shares": [
+        6.262,
+        6.655,
+        6.559,
+        7.256,
+        5.709,
+        6.316,
+        6.078
+      ],
+      "slope": -0.0743,
+      "recent_share": 6.197,
+      "delta": -0.261,
       "trend": "declining"
     },
     {
       "topic": "Innovative Teaching Methods",
       "counts": [
-        81,
-        81,
-        72,
-        58,
+        82,
+        80,
+        74,
+        57,
         62,
-        51,
-        45
+        49,
+        44
       ],
       "shares": [
-        0.812,
-        0.803,
-        0.721,
-        0.538,
-        0.524,
-        0.379,
-        0.31
+        0.859,
+        0.838,
+        0.754,
+        0.545,
+        0.526,
+        0.369,
+        0.309
       ],
-      "slope": -0.0911,
-      "recent_share": 0.345,
-      "delta": -0.463,
-      "trend": "declining"
-    },
-    {
-      "topic": "Teacher Education and Leadership Studies",
-      "counts": [
-        296,
-        270,
-        328,
-        254,
-        346,
-        332,
-        341
-      ],
-      "shares": [
-        2.966,
-        2.676,
-        3.284,
-        2.354,
-        2.926,
-        2.465,
-        2.351
-      ],
-      "slope": -0.0938,
-      "recent_share": 2.408,
-      "delta": -0.413,
+      "slope": -0.1006,
+      "recent_share": 0.339,
+      "delta": -0.51,
       "trend": "declining"
     },
     {
       "topic": "Mobile Learning in Education",
       "counts": [
         73,
-        75,
-        47,
-        63,
+        77,
+        49,
+        65,
         31,
         35,
         27
       ],
       "shares": [
-        0.732,
-        0.743,
-        0.471,
-        0.584,
-        0.262,
-        0.26,
-        0.186
+        0.764,
+        0.807,
+        0.499,
+        0.621,
+        0.263,
+        0.263,
+        0.19
       ],
-      "slope": -0.1005,
-      "recent_share": 0.223,
-      "delta": -0.515,
-      "trend": "declining"
-    },
-    {
-      "topic": "Online and Blended Learning",
-      "counts": [
-        239,
-        258,
-        268,
-        326,
-        297,
-        304,
-        225
-      ],
-      "shares": [
-        2.395,
-        2.557,
-        2.683,
-        3.022,
-        2.511,
-        2.257,
-        1.551
-      ],
-      "slope": -0.118,
-      "recent_share": 1.904,
-      "delta": -0.572,
-      "trend": "declining"
-    },
-    {
-      "topic": "Teaching and Learning Programming",
-      "counts": [
-        679,
-        701,
-        706,
-        893,
-        674,
-        891,
-        909
-      ],
-      "shares": [
-        6.804,
-        6.949,
-        7.068,
-        8.277,
-        5.699,
-        6.616,
-        6.267
-      ],
-      "slope": -0.1302,
-      "recent_share": 6.441,
-      "delta": -0.435,
-      "trend": "declining"
-    },
-    {
-      "topic": "Science Education and Pedagogy",
-      "counts": [
-        321,
-        329,
-        286,
-        309,
-        298,
-        387,
-        328
-      ],
-      "shares": [
-        3.217,
-        3.261,
-        2.863,
-        2.864,
-        2.52,
-        2.873,
-        2.261
-      ],
-      "slope": -0.1424,
-      "recent_share": 2.567,
-      "delta": -0.672,
+      "slope": -0.1088,
+      "recent_share": 0.227,
+      "delta": -0.559,
       "trend": "declining"
     },
     {
       "topic": "Innovative Human-Technology Interaction",
       "counts": [
-        360,
-        329,
-        357,
-        320,
-        380,
-        411,
-        359
+        390,
+        332,
+        362,
+        303,
+        392,
+        413,
+        470
       ],
       "shares": [
-        3.608,
-        3.261,
-        3.574,
-        2.966,
-        3.213,
-        3.052,
-        2.475
+        4.084,
+        3.479,
+        3.687,
+        2.896,
+        3.325,
+        3.109,
+        3.303
       ],
-      "slope": -0.1492,
-      "recent_share": 2.764,
-      "delta": -0.671,
+      "slope": -0.123,
+      "recent_share": 3.206,
+      "delta": -0.575,
+      "trend": "declining"
+    },
+    {
+      "topic": "Teacher Education and Leadership Studies",
+      "counts": [
+        298,
+        268,
+        328,
+        249,
+        343,
+        326,
+        333
+      ],
+      "shares": [
+        3.12,
+        2.809,
+        3.341,
+        2.38,
+        2.91,
+        2.454,
+        2.34
+      ],
+      "slope": -0.1243,
+      "recent_share": 2.397,
+      "delta": -0.567,
+      "trend": "declining"
+    },
+    {
+      "topic": "Online and Blended Learning",
+      "counts": [
+        246,
+        257,
+        271,
+        322,
+        301,
+        306,
+        223
+      ],
+      "shares": [
+        2.576,
+        2.693,
+        2.76,
+        3.078,
+        2.553,
+        2.304,
+        1.567
+      ],
+      "slope": -0.1433,
+      "recent_share": 1.935,
+      "delta": -0.699,
+      "trend": "declining"
+    },
+    {
+      "topic": "Science Education and Pedagogy",
+      "counts": [
+        316,
+        327,
+        290,
+        310,
+        296,
+        382,
+        324
+      ],
+      "shares": [
+        3.309,
+        3.427,
+        2.954,
+        2.963,
+        2.511,
+        2.876,
+        2.277
+      ],
+      "slope": -0.1658,
+      "recent_share": 2.577,
+      "delta": -0.792,
       "trend": "declining"
     },
     {
       "topic": "Interactive and Immersive Displays",
       "counts": [
         355,
-        363,
-        275,
-        312,
-        368,
-        355,
-        361
+        356,
+        276,
+        309,
+        371,
+        353,
+        368
       ],
       "shares": [
-        3.557,
-        3.598,
-        2.753,
-        2.892,
-        3.112,
-        2.636,
-        2.489
+        3.717,
+        3.731,
+        2.811,
+        2.954,
+        3.147,
+        2.657,
+        2.586
       ],
-      "slope": -0.1703,
-      "recent_share": 2.562,
-      "delta": -1.015,
+      "slope": -0.1859,
+      "recent_share": 2.622,
+      "delta": -1.103,
       "trend": "declining"
     },
     {
       "topic": "Online Learning and Analytics",
       "counts": [
-        365,
-        353,
-        286,
+        369,
         357,
+        298,
+        349,
         374,
-        373,
-        264
+        366,
+        268
       ],
       "shares": [
-        3.658,
-        3.499,
-        2.863,
-        3.309,
-        3.162,
-        2.77,
-        1.82
+        3.864,
+        3.741,
+        3.035,
+        3.336,
+        3.173,
+        2.755,
+        1.883
       ],
-      "slope": -0.2383,
-      "recent_share": 2.295,
-      "delta": -1.284,
+      "slope": -0.2777,
+      "recent_share": 2.319,
+      "delta": -1.484,
       "trend": "declining"
     }
   ],
@@ -3841,125 +3766,125 @@
       "topic": "Artificial Intelligence in Education",
       "counts": [
         5,
-        14,
-        34,
-        59,
-        182,
-        553,
-        780
+        15,
+        37,
+        57,
+        183,
+        543,
+        771
       ],
       "shares": [
-        0.05,
-        0.139,
-        0.34,
-        0.547,
-        1.539,
-        4.106,
-        5.378
+        0.052,
+        0.157,
+        0.377,
+        0.545,
+        1.552,
+        4.088,
+        5.418
       ],
-      "slope": 0.897,
-      "recent_share": 4.742,
-      "delta": 4.647,
+      "slope": 0.8977,
+      "recent_share": 4.753,
+      "delta": 4.649,
       "trend": "rising"
     },
     {
       "topic": "Ethics and Social Impacts of AI",
       "counts": [
         26,
-        45,
-        68,
-        84,
-        121,
-        157,
-        218
+        41,
+        67,
+        78,
+        123,
+        155,
+        264
       ],
       "shares": [
-        0.261,
-        0.446,
-        0.681,
-        0.779,
-        1.023,
-        1.166,
-        1.503
+        0.272,
+        0.43,
+        0.682,
+        0.746,
+        1.043,
+        1.167,
+        1.855
       ],
-      "slope": 0.1967,
-      "recent_share": 1.334,
-      "delta": 0.981,
-      "trend": "rising"
-    },
-    {
-      "topic": "Augmented Reality Applications",
-      "counts": [
-        182,
-        221,
-        213,
-        294,
-        337,
-        331,
-        381
-      ],
-      "shares": [
-        1.824,
-        2.191,
-        2.132,
-        2.725,
-        2.849,
-        2.458,
-        2.627
-      ],
-      "slope": 0.1307,
-      "recent_share": 2.542,
-      "delta": 0.535,
+      "slope": 0.2351,
+      "recent_share": 1.511,
+      "delta": 1.16,
       "trend": "rising"
     },
     {
       "topic": "Social Robot Interaction and HRI",
       "counts": [
-        82,
-        117,
-        131,
-        168,
-        167,
+        87,
+        116,
+        134,
+        163,
+        171,
         203,
-        242
+        270
       ],
       "shares": [
-        0.822,
-        1.16,
-        1.311,
-        1.557,
-        1.412,
-        1.507,
-        1.669
+        0.911,
+        1.216,
+        1.365,
+        1.558,
+        1.451,
+        1.528,
+        1.897
       ],
-      "slope": 0.1191,
-      "recent_share": 1.588,
-      "delta": 0.597,
+      "slope": 0.131,
+      "recent_share": 1.712,
+      "delta": 0.649,
       "trend": "rising"
     },
     {
       "topic": "Virtual Reality Applications and Impacts",
       "counts": [
-        572,
-        629,
-        641,
-        674,
-        693,
-        881,
-        974
+        562,
+        573,
+        631,
+        656,
+        681,
+        868,
+        971
       ],
       "shares": [
-        5.732,
-        6.235,
-        6.417,
-        6.247,
-        5.859,
-        6.541,
-        6.715
+        5.885,
+        6.005,
+        6.427,
+        6.271,
+        5.777,
+        6.534,
+        6.823
       ],
-      "slope": 0.1072,
-      "recent_share": 6.628,
-      "delta": 0.644,
+      "slope": 0.1151,
+      "recent_share": 6.678,
+      "delta": 0.733,
+      "trend": "rising"
+    },
+    {
+      "topic": "Augmented Reality Applications",
+      "counts": [
+        188,
+        222,
+        207,
+        291,
+        336,
+        332,
+        381
+      ],
+      "shares": [
+        1.969,
+        2.327,
+        2.108,
+        2.782,
+        2.85,
+        2.499,
+        2.677
+      ],
+      "slope": 0.1146,
+      "recent_share": 2.588,
+      "delta": 0.44,
       "trend": "rising"
     },
     {
@@ -3967,174 +3892,174 @@
       "counts": [
         82,
         71,
-        80,
-        105,
+        85,
+        103,
         129,
         165,
-        197
+        198
       ],
       "shares": [
-        0.822,
-        0.704,
-        0.801,
-        0.973,
-        1.091,
-        1.225,
-        1.358
+        0.859,
+        0.744,
+        0.866,
+        0.985,
+        1.094,
+        1.242,
+        1.391
       ],
-      "slope": 0.105,
-      "recent_share": 1.292,
-      "delta": 0.529,
+      "slope": 0.1007,
+      "recent_share": 1.317,
+      "delta": 0.515,
       "trend": "rising"
     },
     {
       "topic": "AI in Service Interactions",
       "counts": [
-        13,
-        17,
-        28,
+        10,
+        18,
+        27,
         36,
         43,
         61,
-        106
+        97
       ],
       "shares": [
-        0.13,
-        0.169,
-        0.28,
-        0.334,
-        0.364,
-        0.453,
-        0.731
+        0.105,
+        0.189,
+        0.275,
+        0.344,
+        0.365,
+        0.459,
+        0.682
       ],
-      "slope": 0.0877,
-      "recent_share": 0.592,
-      "delta": 0.442,
+      "slope": 0.0843,
+      "recent_share": 0.571,
+      "delta": 0.423,
       "trend": "rising"
     },
     {
       "topic": "Intelligent Tutoring Systems and Adaptive Learning",
       "counts": [
-        104,
-        140,
-        149,
-        140,
-        152,
-        195,
-        272
+        103,
+        139,
+        153,
+        139,
+        150,
+        192,
+        279
       ],
       "shares": [
-        1.042,
-        1.388,
-        1.492,
-        1.298,
-        1.285,
-        1.448,
-        1.875
+        1.079,
+        1.457,
+        1.558,
+        1.329,
+        1.272,
+        1.445,
+        1.961
       ],
-      "slope": 0.0861,
-      "recent_share": 1.661,
-      "delta": 0.447,
-      "trend": "rising"
-    },
-    {
-      "topic": "EFL/ESL Teaching and Learning",
-      "counts": [
-        26,
-        30,
-        28,
-        44,
-        48,
-        82,
-        106
-      ],
-      "shares": [
-        0.261,
-        0.297,
-        0.28,
-        0.408,
-        0.406,
-        0.609,
-        0.731
-      ],
-      "slope": 0.0771,
-      "recent_share": 0.67,
-      "delta": 0.391,
+      "slope": 0.0834,
+      "recent_share": 1.703,
+      "delta": 0.435,
       "trend": "rising"
     },
     {
       "topic": "Human-Automation Interaction and Safety",
       "counts": [
-        77,
+        75,
         59,
-        78,
+        79,
         67,
         101,
         131,
-        172
+        183
       ],
       "shares": [
-        0.772,
-        0.585,
-        0.781,
-        0.621,
-        0.854,
-        0.973,
-        1.186
+        0.785,
+        0.618,
+        0.805,
+        0.64,
+        0.857,
+        0.986,
+        1.286
       ],
-      "slope": 0.0747,
-      "recent_share": 1.079,
-      "delta": 0.401,
+      "slope": 0.0818,
+      "recent_share": 1.136,
+      "delta": 0.435,
+      "trend": "rising"
+    },
+    {
+      "topic": "EFL/ESL Teaching and Learning",
+      "counts": [
+        27,
+        24,
+        29,
+        45,
+        47,
+        81,
+        102
+      ],
+      "shares": [
+        0.283,
+        0.252,
+        0.295,
+        0.43,
+        0.399,
+        0.61,
+        0.717
+      ],
+      "slope": 0.0758,
+      "recent_share": 0.663,
+      "delta": 0.396,
       "trend": "rising"
     },
     {
       "topic": "Digital Media and Visual Art",
       "counts": [
+        4,
         0,
-        0,
-        14,
+        10,
         18,
         29,
-        52,
-        47
+        51,
+        60
       ],
       "shares": [
+        0.042,
         0.0,
-        0.0,
-        0.14,
-        0.167,
-        0.245,
-        0.386,
-        0.324
+        0.102,
+        0.172,
+        0.246,
+        0.384,
+        0.422
       ],
-      "slope": 0.066,
-      "recent_share": 0.355,
-      "delta": 0.355,
+      "slope": 0.0733,
+      "recent_share": 0.403,
+      "delta": 0.382,
       "trend": "rising"
     },
     {
-      "topic": "Misinformation and Its Impacts",
+      "topic": "Digital Mental Health Interventions",
       "counts": [
-        24,
-        23,
-        32,
-        42,
-        59,
-        59,
-        87
+        13,
+        30,
+        28,
+        30,
+        34,
+        67,
+        86
       ],
       "shares": [
-        0.241,
-        0.228,
-        0.32,
-        0.389,
-        0.499,
-        0.438,
-        0.6
+        0.136,
+        0.314,
+        0.285,
+        0.287,
+        0.288,
+        0.504,
+        0.604
       ],
-      "slope": 0.0599,
-      "recent_share": 0.519,
-      "delta": 0.285,
+      "slope": 0.0638,
+      "recent_share": 0.554,
+      "delta": 0.329,
       "trend": "rising"
     }
   ],
@@ -4142,301 +4067,301 @@
     {
       "topic": "Online Learning and Analytics",
       "counts": [
-        365,
-        353,
-        286,
+        369,
         357,
+        298,
+        349,
         374,
-        373,
-        264
+        366,
+        268
       ],
       "shares": [
-        3.658,
-        3.499,
-        2.863,
-        3.309,
-        3.162,
-        2.77,
-        1.82
+        3.864,
+        3.741,
+        3.035,
+        3.336,
+        3.173,
+        2.755,
+        1.883
       ],
-      "slope": -0.2383,
-      "recent_share": 2.295,
-      "delta": -1.284,
+      "slope": -0.2777,
+      "recent_share": 2.319,
+      "delta": -1.484,
       "trend": "declining"
     },
     {
       "topic": "Interactive and Immersive Displays",
       "counts": [
         355,
-        363,
-        275,
-        312,
-        368,
-        355,
-        361
+        356,
+        276,
+        309,
+        371,
+        353,
+        368
       ],
       "shares": [
-        3.557,
-        3.598,
-        2.753,
-        2.892,
-        3.112,
-        2.636,
-        2.489
+        3.717,
+        3.731,
+        2.811,
+        2.954,
+        3.147,
+        2.657,
+        2.586
       ],
-      "slope": -0.1703,
-      "recent_share": 2.562,
-      "delta": -1.015,
-      "trend": "declining"
-    },
-    {
-      "topic": "Innovative Human-Technology Interaction",
-      "counts": [
-        360,
-        329,
-        357,
-        320,
-        380,
-        411,
-        359
-      ],
-      "shares": [
-        3.608,
-        3.261,
-        3.574,
-        2.966,
-        3.213,
-        3.052,
-        2.475
-      ],
-      "slope": -0.1492,
-      "recent_share": 2.764,
-      "delta": -0.671,
+      "slope": -0.1859,
+      "recent_share": 2.622,
+      "delta": -1.103,
       "trend": "declining"
     },
     {
       "topic": "Science Education and Pedagogy",
       "counts": [
-        321,
-        329,
-        286,
-        309,
-        298,
-        387,
-        328
+        316,
+        327,
+        290,
+        310,
+        296,
+        382,
+        324
       ],
       "shares": [
-        3.217,
-        3.261,
-        2.863,
-        2.864,
-        2.52,
-        2.873,
-        2.261
+        3.309,
+        3.427,
+        2.954,
+        2.963,
+        2.511,
+        2.876,
+        2.277
       ],
-      "slope": -0.1424,
-      "recent_share": 2.567,
-      "delta": -0.672,
-      "trend": "declining"
-    },
-    {
-      "topic": "Teaching and Learning Programming",
-      "counts": [
-        679,
-        701,
-        706,
-        893,
-        674,
-        891,
-        909
-      ],
-      "shares": [
-        6.804,
-        6.949,
-        7.068,
-        8.277,
-        5.699,
-        6.616,
-        6.267
-      ],
-      "slope": -0.1302,
-      "recent_share": 6.441,
-      "delta": -0.435,
+      "slope": -0.1658,
+      "recent_share": 2.577,
+      "delta": -0.792,
       "trend": "declining"
     },
     {
       "topic": "Online and Blended Learning",
       "counts": [
-        239,
-        258,
-        268,
-        326,
-        297,
-        304,
-        225
+        246,
+        257,
+        271,
+        322,
+        301,
+        306,
+        223
       ],
       "shares": [
-        2.395,
-        2.557,
-        2.683,
-        3.022,
-        2.511,
-        2.257,
-        1.551
+        2.576,
+        2.693,
+        2.76,
+        3.078,
+        2.553,
+        2.304,
+        1.567
       ],
-      "slope": -0.118,
-      "recent_share": 1.904,
-      "delta": -0.572,
+      "slope": -0.1433,
+      "recent_share": 1.935,
+      "delta": -0.699,
+      "trend": "declining"
+    },
+    {
+      "topic": "Teacher Education and Leadership Studies",
+      "counts": [
+        298,
+        268,
+        328,
+        249,
+        343,
+        326,
+        333
+      ],
+      "shares": [
+        3.12,
+        2.809,
+        3.341,
+        2.38,
+        2.91,
+        2.454,
+        2.34
+      ],
+      "slope": -0.1243,
+      "recent_share": 2.397,
+      "delta": -0.567,
+      "trend": "declining"
+    },
+    {
+      "topic": "Innovative Human-Technology Interaction",
+      "counts": [
+        390,
+        332,
+        362,
+        303,
+        392,
+        413,
+        470
+      ],
+      "shares": [
+        4.084,
+        3.479,
+        3.687,
+        2.896,
+        3.325,
+        3.109,
+        3.303
+      ],
+      "slope": -0.123,
+      "recent_share": 3.206,
+      "delta": -0.575,
       "trend": "declining"
     },
     {
       "topic": "Mobile Learning in Education",
       "counts": [
         73,
-        75,
-        47,
-        63,
+        77,
+        49,
+        65,
         31,
         35,
         27
       ],
       "shares": [
-        0.732,
-        0.743,
-        0.471,
-        0.584,
-        0.262,
-        0.26,
-        0.186
+        0.764,
+        0.807,
+        0.499,
+        0.621,
+        0.263,
+        0.263,
+        0.19
       ],
-      "slope": -0.1005,
-      "recent_share": 0.223,
-      "delta": -0.515,
-      "trend": "declining"
-    },
-    {
-      "topic": "Teacher Education and Leadership Studies",
-      "counts": [
-        296,
-        270,
-        328,
-        254,
-        346,
-        332,
-        341
-      ],
-      "shares": [
-        2.966,
-        2.676,
-        3.284,
-        2.354,
-        2.926,
-        2.465,
-        2.351
-      ],
-      "slope": -0.0938,
-      "recent_share": 2.408,
-      "delta": -0.413,
+      "slope": -0.1088,
+      "recent_share": 0.227,
+      "delta": -0.559,
       "trend": "declining"
     },
     {
       "topic": "Innovative Teaching Methods",
       "counts": [
-        81,
-        81,
-        72,
-        58,
+        82,
+        80,
+        74,
+        57,
         62,
-        51,
-        45
+        49,
+        44
       ],
       "shares": [
-        0.812,
-        0.803,
-        0.721,
-        0.538,
-        0.524,
-        0.379,
-        0.31
+        0.859,
+        0.838,
+        0.754,
+        0.545,
+        0.526,
+        0.369,
+        0.309
       ],
-      "slope": -0.0911,
-      "recent_share": 0.345,
-      "delta": -0.463,
+      "slope": -0.1006,
+      "recent_share": 0.339,
+      "delta": -0.51,
+      "trend": "declining"
+    },
+    {
+      "topic": "Teaching and Learning Programming",
+      "counts": [
+        598,
+        635,
+        644,
+        759,
+        673,
+        839,
+        865
+      ],
+      "shares": [
+        6.262,
+        6.655,
+        6.559,
+        7.256,
+        5.709,
+        6.316,
+        6.078
+      ],
+      "slope": -0.0743,
+      "recent_share": 6.197,
+      "delta": -0.261,
       "trend": "declining"
     },
     {
       "topic": "Educational Technology in Learning",
       "counts": [
-        56,
-        46,
-        35,
-        19,
-        32,
+        54,
+        45,
+        36,
+        18,
+        31,
         24,
-        21
+        19
       ],
       "shares": [
-        0.561,
-        0.456,
-        0.35,
-        0.176,
-        0.271,
-        0.178,
-        0.145
+        0.565,
+        0.472,
+        0.367,
+        0.172,
+        0.263,
+        0.181,
+        0.134
       ],
-      "slope": -0.0673,
-      "recent_share": 0.161,
-      "delta": -0.347,
+      "slope": -0.0707,
+      "recent_share": 0.158,
+      "delta": -0.361,
       "trend": "declining"
     },
     {
       "topic": "Mathematics Education and Teaching Techniques",
       "counts": [
         88,
-        92,
-        68,
-        89,
-        76,
         87,
-        75
+        69,
+        91,
+        77,
+        88,
+        76
       ],
       "shares": [
-        0.882,
+        0.921,
         0.912,
-        0.681,
-        0.825,
-        0.643,
-        0.646,
-        0.517
+        0.703,
+        0.87,
+        0.653,
+        0.662,
+        0.534
       ],
-      "slope": -0.0595,
-      "recent_share": 0.582,
-      "delta": -0.316,
+      "slope": -0.0611,
+      "recent_share": 0.598,
+      "delta": -0.319,
       "trend": "declining"
     },
     {
       "topic": "Open Education and E-Learning",
       "counts": [
-        43,
+        41,
         46,
-        37,
-        22,
+        36,
+        21,
         25,
         15,
-        28
+        29
       ],
       "shares": [
-        0.431,
-        0.456,
-        0.37,
-        0.204,
-        0.211,
-        0.111,
-        0.193
+        0.429,
+        0.482,
+        0.367,
+        0.201,
+        0.212,
+        0.113,
+        0.204
       ],
-      "slope": -0.0558,
-      "recent_share": 0.152,
-      "delta": -0.291,
+      "slope": -0.056,
+      "recent_share": 0.159,
+      "delta": -0.297,
       "trend": "declining"
     }
   ]
